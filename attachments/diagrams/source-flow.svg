@@ -1,96 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="780" viewBox="0 0 1360 780" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="700" viewBox="0 0 1360 700" role="img" aria-labelledby="title desc">
   <title id="title">Source to command center flow</title>
-  <desc id="desc">Hand-drawn style system diagram for My Wedding Assistant.</desc>
+  <desc id="desc">Editorial Excalidraw-style system diagram for My Wedding Assistant.</desc>
   <defs>
+    <pattern id="paper-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#e8dcc8" stroke-width="0.8" opacity="0.34"/>
+    </pattern>
     <marker id="arrow-ink" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#24303a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
     <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#2f80ed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#2d6cdf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
     <marker id="arrow-green" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#2f9e6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#2d8065" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#b56b21" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
     <marker id="arrow-rose" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
-      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#d64572" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#b54860" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="1360" height="780" fill="#fffdf7"/>
+  <rect x="0" y="0" width="1360" height="700" fill="#f7f2e8"/>
+  <rect x="0" y="0" width="1360" height="700" fill="url(#paper-grid)"/>
 
-    <g><text x="680" y="45" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#1f2933">From scattered source material to command center</text></g>
-    <g><text x="680" y="90" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#52606d">Raw files stay preserved. Useful facts become tasks, pages, decisions, and drafts.</text></g>
+    <g><text x="74" y="55" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="800" fill="#24303a">Source material becomes an organized wedding vault</text></g>
+    <g><text x="74" y="94" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#66717d">Emails, Drive files, transcripts, meeting notes, PDFs, and exports stay preserved before curation.</text></g>
 
-    <rect x="64" y="130" width="235" height="96" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="60" y="125" width="235" height="96" rx="22" fill="#eaf3ff" stroke="#2f80ed" stroke-width="2.5"/>
-    <g><text x="177.5" y="161.84" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">💌 Gmail</text><text x="177.5" y="184.16" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">vendor replies</text></g>
-
-
-    <rect x="64" y="260" width="235" height="96" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="60" y="255" width="235" height="96" rx="22" fill="#e9f8f1" stroke="#2f9e6e" stroke-width="2.5"/>
-    <g><text x="177.5" y="291.84" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">📂 Google Drive</text><text x="177.5" y="314.15999999999997" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">files + sheets</text></g>
+    <rect x="45" y="134" width="300" height="492" rx="20" fill="none" stroke="#cfc3ae" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <text x="65" y="164" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#66717d" letter-spacing="0">SOURCE MATERIAL</text>
 
 
-    <rect x="64" y="390" width="235" height="96" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="60" y="385" width="235" height="96" rx="22" fill="#ffeaf1" stroke="#d64572" stroke-width="2.5"/>
-    <g><text x="177.5" y="421.84" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">🎙️ Transcripts</text><text x="177.5" y="444.15999999999997" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">recordings + meetings</text></g>
+    <rect x="395" y="134" width="640" height="492" rx="20" fill="none" stroke="#cfc3ae" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <text x="415" y="164" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#66717d" letter-spacing="0">AGENT REVIEW</text>
 
 
-    <rect x="64" y="520" width="235" height="96" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="60" y="515" width="235" height="96" rx="22" fill="#fff4d6" stroke="#d99a00" stroke-width="2.5"/>
-    <g><text x="177.5" y="551.84" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">📝 Local files</text><text x="177.5" y="574.1600000000001" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#1f2933">notes, PDFs, exports</text></g>
+    <rect x="1080" y="134" width="270" height="492" rx="20" fill="none" stroke="#cfc3ae" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <text x="1100" y="164" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#66717d" letter-spacing="0">CURATED VAULT</text>
 
 
-    <rect x="369" y="335" width="280" height="132" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="365" y="330" width="280" height="132" rx="22" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
-    <g><text x="505" y="382.36" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1f2933">📥 raw/unprocessed</text><text x="505" y="409.64" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1f2933">source inbox</text></g>
+    <rect x="81" y="190" width="232" height="74" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="78" y="186" width="232" height="74" rx="14" fill="#e7f0ff" stroke="#2d6cdf" stroke-width="2"/>
+    <g><text x="194" y="212.375" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">Gmail</text><text x="194" y="233.625" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">vendor replies</text></g>
 
 
-    <rect x="719" y="335" width="280" height="132" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="715" y="330" width="280" height="132" rx="22" fill="#f0ecff" stroke="#7c5cc4" stroke-width="2.5"/>
-    <g><text x="855" y="382.36" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1f2933">⚙️ Agent workflows</text><text x="855" y="409.64" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1f2933">ingest, triage, draft</text></g>
+    <rect x="81" y="298" width="232" height="74" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="78" y="294" width="232" height="74" rx="14" fill="#e6f3ec" stroke="#2d8065" stroke-width="2"/>
+    <g><text x="194" y="320.375" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">Google Drive</text><text x="194" y="341.625" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">files + sheets</text></g>
 
 
-    <rect x="1064" y="185" width="260" height="124" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="1060" y="180" width="260" height="124" rx="22" fill="#eaf3ff" stroke="#2f80ed" stroke-width="2.5"/>
-    <g><text x="1190" y="229.6" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">🗂️ Wedding wiki</text><text x="1190" y="254.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">tasks, vendors, decisions</text></g>
+    <rect x="81" y="406" width="232" height="74" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="78" y="402" width="232" height="74" rx="14" fill="#fde9ee" stroke="#b54860" stroke-width="2"/>
+    <g><text x="194" y="428.375" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">🎙️ Transcripts</text><text x="194" y="449.625" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">recordings + meetings</text></g>
 
 
-    <rect x="1064" y="515" width="260" height="112" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="1060" y="510" width="260" height="112" rx="22" fill="#e9f8f1" stroke="#2f9e6e" stroke-width="2.5"/>
-    <g><text x="1190" y="553.6" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">🗃️ raw/processed</text><text x="1190" y="578.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">reviewed archive</text></g>
+    <rect x="81" y="514" width="232" height="74" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="78" y="510" width="232" height="74" rx="14" fill="#fff0d5" stroke="#b56b21" stroke-width="2"/>
+    <g><text x="194" y="536.375" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">Local notes</text><text x="194" y="557.625" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="650" fill="#24303a">PDFs + exports</text></g>
 
 
-    <rect x="369" y="655" width="630" height="90" rx="22" fill="#1f2933" opacity="0.07"/>
-    <rect x="365" y="650" width="630" height="90" rx="22" fill="#ffeaf1" stroke="#d64572" stroke-width="2.5" stroke-dasharray="9 8"/>
-    <g><text x="680" y="682.6" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">🔒 Private mode</text><text x="680" y="707.4" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#1f2933">optional ignored files</text></g>
+    <rect x="443" y="282" width="250" height="122" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="440" y="278" width="250" height="122" rx="14" fill="#ffffff" stroke="#24303a" stroke-width="2"/>
+    <g><text x="565" y="325.875" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="650" fill="#24303a">raw/unprocessed</text><text x="565" y="352.125" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="650" fill="#24303a">source inbox</text></g>
 
 
-    <path d="M 295 173 C 330 173, 330 350, 365 350" fill="none" stroke="#2f80ed" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-    <g><text x="330" y="258.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2f80ed">drop in</text></g>
+    <rect x="763" y="282" width="250" height="122" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="760" y="278" width="250" height="122" rx="14" fill="#edf0f3" stroke="#51606f" stroke-width="2"/>
+    <g><text x="885" y="326.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="650" fill="#24303a">Codex or Claude Code</text><text x="885" y="351.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="650" fill="#24303a">reads repo instructions</text></g>
 
 
-    <path d="M 295 303 C 330 303, 330 378, 365 378" fill="none" stroke="#2f9e6e" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-green)"/>
-    <g><text x="330" y="337.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2f9e6e">export</text></g>
+    <rect x="1103" y="211" width="230" height="108" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="1100" y="207" width="230" height="108" rx="14" fill="#e7f0ff" stroke="#2d6cdf" stroke-width="2"/>
+    <g><text x="1215" y="251" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="650" fill="#24303a">Wedding wiki</text><text x="1215" y="271" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="650" fill="#24303a">tasks, pages, decisions</text></g>
 
 
-    <path d="M 295 433 C 330 433, 330 406, 365 406" fill="none" stroke="#d64572" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
-    <g><text x="330" y="416.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#d64572">transcribe</text></g>
+    <rect x="1115" y="445" width="205" height="96" rx="14" fill="#24303a" opacity="0.055"/>
+    <rect x="1112" y="441" width="205" height="96" rx="14" fill="#e6f3ec" stroke="#2d8065" stroke-width="2"/>
+    <g><text x="1214.5" y="477.75" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#24303a">raw/processed</text><text x="1214.5" y="500.25" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#24303a">reviewed archive</text></g>
 
 
-    <path d="M 295 563 C 330 563, 330 434, 365 434" fill="none" stroke="#d99a00" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
-    <g><text x="330" y="495.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#d99a00">save</text></g>
+    <g transform="rotate(1.2 713 562)">
+      <rect x="551" y="530" width="330" height="72" rx="9" fill="#24303a" opacity="0.05"/>
+      <rect x="548" y="526" width="330" height="72" rx="9" fill="#fde9ee" stroke="#b54860" stroke-width="1.5"/>
+      <g><text x="564" y="552.625" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="620" fill="#24303a">Optional private mode:</text><text x="564" y="571.375" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="620" fill="#24303a">ignored files for sensitive docs.</text></g>
+    </g>
 
 
-    <path d="M 645 396 C 680 396, 680 396, 715 396" fill="none" stroke="#7c5cc4" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
-    <g><text x="680" y="393" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#7c5cc4">review</text></g>
+    <path d="M 310 223 C 375 223, 375 308, 440 308" fill="none" stroke="#2d6cdf" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+    <g>
+        <rect x="318" y="228.5" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#2d6cdf" stroke-width="1" opacity="0.96"/>
+        <g><text x="377" y="244.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#2d6cdf">drop</text></g>
+      </g>
 
 
-    <path d="M 995 369 C 1027.5 369, 1027.5 242, 1060 242" fill="none" stroke="#2f80ed" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-    <g><text x="1027.5" y="302.5" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2f80ed">curate</text></g>
+    <path d="M 310 331 C 375 331, 375 328, 440 328" fill="none" stroke="#2d8065" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+    <g>
+        <rect x="316" y="292.5" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#2d8065" stroke-width="1" opacity="0.96"/>
+        <g><text x="375" y="308.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#2d8065">export</text></g>
+      </g>
 
 
-    <path d="M 995 430 C 1027.5 430, 1027.5 566, 1060 566" fill="none" stroke="#2f9e6e" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow-green)"/>
-    <g><text x="1027.5" y="495" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#2f9e6e">preserve</text></g>
+    <path d="M 310 439 C 375 439, 375 348, 440 348" fill="none" stroke="#b54860" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-rose)"/>
+    <g>
+        <rect x="316" y="356.5" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#b54860" stroke-width="1" opacity="0.96"/>
+        <g><text x="375" y="372.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#b54860">paste</text></g>
+      </g>
+
+
+    <path d="M 310 547 C 375 547, 375 368, 440 368" fill="none" stroke="#b56b21" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+    <g>
+        <rect x="316" y="458.5" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#b56b21" stroke-width="1" opacity="0.96"/>
+        <g><text x="375" y="474.5" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#b56b21">save</text></g>
+      </g>
+
+
+    <path d="M 690 339 L 760 339" fill="none" stroke="#51606f" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+    <g>
+        <rect x="666" y="322" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#51606f" stroke-width="1" opacity="0.96"/>
+        <g><text x="725" y="338" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#51606f">review</text></g>
+      </g>
+
+
+    <path d="M 1010 321 C 1055 321, 1055 261, 1100 261" fill="none" stroke="#2d6cdf" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+    <g>
+        <rect x="996" y="254" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#2d6cdf" stroke-width="1" opacity="0.96"/>
+        <g><text x="1055" y="270" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#2d6cdf">curate</text></g>
+      </g>
+
+
+    <path d="M 1010 359 C 1061 359, 1061 489, 1112 489" fill="none" stroke="#2d8065" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+    <g>
+        <rect x="1002" y="429" width="118" height="30" rx="15" fill="#f7f2e8" stroke="#2d8065" stroke-width="1" opacity="0.96"/>
+        <g><text x="1061" y="445" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="760" fill="#2d8065">preserve</text></g>
+      </g>
 
 
 </svg>

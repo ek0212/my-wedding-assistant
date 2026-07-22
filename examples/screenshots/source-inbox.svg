@@ -1,36 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-label="📥 Source inbox before processing">
-  <rect x="0" y="0" width="1280" height="760" fill="#fbfaf6"/>
-  <rect x="40" y="36" width="1200" height="688" rx="28" fill="#ffffff" stroke="#d9dee7" stroke-width="2"/>
-  <text x="80" y="82" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#1f2933">📥 Source inbox before processing</text>
-  <text x="80" y="122" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#52606d">Messy input stays preserved before the agent curates it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-label="Source inbox before processing">
+  <rect x="0" y="0" width="1280" height="760" fill="#f5efe4"/>
+  <rect x="32" y="30" width="1216" height="700" rx="26" fill="#fffaf2" stroke="#d9ccba" stroke-width="1.5"/>
+  <text x="58" y="64" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="820" fill="#24303a" letter-spacing="0">Source inbox before processing</text>
+  <text x="58" y="92" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="540" fill="#66717d" letter-spacing="0">Messy inputs stay preserved before agent curation.</text>
+
+  <rect x="58" y="92" width="242" height="610" rx="16" fill="#f0e7d8" stroke="#d9ccba" stroke-width="1.5"/>
+  <text x="82" y="126" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="790" fill="#24303a" letter-spacing="0">my-wedding-assistant</text>
+  <text x="82" y="152" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#8d7f6d" letter-spacing="0">template repo</text>
+
+      <rect x="76" y="177" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="194" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">README.md</text>
+
+      <rect x="76" y="217" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="234" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">QUICKSTART.md</text>
+
+      <rect x="76" y="257" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="274" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">wiki/index.md</text>
+
+      <rect x="76" y="297" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="314" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">wiki/planning/todo.md</text>
+
+      <rect x="76" y="337" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="354" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">wiki/vendors/venues.md</text>
+
+      <rect x="76" y="377" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="394" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">wiki/decisions.md</text>
+
+      <rect x="76" y="417" width="200" height="32" rx="8" fill="#ffffff" stroke="#d9ccba" stroke-width="1"/>
+      <text x="92" y="434" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="760" fill="#24303a" letter-spacing="0">raw/unprocessed/</text>
+
+      <rect x="76" y="457" width="200" height="32" rx="8" fill="none" stroke="none" stroke-width="1"/>
+      <text x="92" y="474" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="560" fill="#66717d" letter-spacing="0">.agents/skills/</text>
 
 
-  <rect x="84" y="178" width="520" height="180" rx="18" fill="#1f2933" opacity="0.08"/>
-  <rect x="80" y="172" width="520" height="180" rx="18" fill="#eaf3ff" stroke="#2f80ed" stroke-width="2"/>
-
-    <text x="112" y="214" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800" fill="#1f2933">💌 Harbor Loft Email</text>
-    <text x="112" y="266" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">Holding Harbor Room for June 14.</text>
-<text x="112" y="294.14" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">Needs guest count, ceremony time,</text>
-<text x="112" y="322.28" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">and DJ direction.</text>
 
 
-  <rect x="664" y="178" width="520" height="180" rx="18" fill="#1f2933" opacity="0.08"/>
-  <rect x="660" y="172" width="520" height="180" rx="18" fill="#ffeaf1" stroke="#d64572" stroke-width="2"/>
-
-    <text x="692" y="214" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800" fill="#1f2933">🎙️ Planner Call Transcript</text>
-    <text x="692" y="266" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">105-115 guests. 5 PM preferred.</text>
-<text x="692" y="294.14" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">DJ choice due February 1.</text>
-<text x="692" y="322.28" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#1f2933">Simple coastal flowers.</text>
+  <rect x="326" y="92" width="896" height="46" rx="14" fill="#fffaf2" stroke="#d9ccba" stroke-width="1.5"/>
+  <circle cx="348" cy="115" r="5.5" fill="#b54860"/>
+  <circle cx="368" cy="115" r="5.5" fill="#b56b21"/>
+  <circle cx="388" cy="115" r="5.5" fill="#2d8065"/>
+  <text x="418" y="116" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="720" fill="#24303a" letter-spacing="0">raw/unprocessed/2027-01-08-planner-call.md</text>
 
 
-  <rect x="84" y="426" width="1100" height="158" rx="18" fill="#1f2933" opacity="0.08"/>
-  <rect x="80" y="420" width="1100" height="158" rx="18" fill="#ffffff" stroke="#d9dee7" stroke-width="2"/>
+  <rect x="329" y="162" width="430" height="210" rx="12" fill="#24303a" opacity="0.055"/>
+  <rect x="326" y="158" width="430" height="210" rx="12" fill="#ffffff" stroke="#d9ccba" stroke-width="1.5"/>
 
-    <text x="112" y="460" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#1f2933">Agent prompt</text>
-    <text x="112" y="512" text-anchor="start" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#7c5cc4">Process the wedding source inbox.</text>
+    <text x="356" y="198" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#24303a" letter-spacing="0">planner-call-transcript.md</text>
+    <text x="356" y="244" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">105-115 guests</text>
+<text x="356" y="274" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">5 PM ceremony preferred</text>
+<text x="356" y="304" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">DJ decision due Feb 1</text>
+<text x="356" y="334" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">Simple coastal flowers</text>
 
-  <rect x="944" y="512" width="190" height="34" rx="17" fill="#f0ecff" stroke="#7c5cc4" stroke-width="1.5"/>
-  <text x="1039" y="530" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#1f2933">raw/unprocessed/</text>
+  <rect x="590" y="320" width="132" height="30" rx="15" fill="#fde9ee" stroke="#b54860" stroke-width="1.2"/>
+  <text x="656" y="336" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="740" fill="#24303a" letter-spacing="0">🎙️ transcript</text>
+
+
+
+  <rect x="795" y="162" width="390" height="210" rx="12" fill="#24303a" opacity="0.055"/>
+  <rect x="792" y="158" width="390" height="210" rx="12" fill="#ffffff" stroke="#d9ccba" stroke-width="1.5"/>
+
+    <text x="822" y="198" text-anchor="start" dominant-baseline="middle" font-family="SFMono-Regular, ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#24303a" letter-spacing="0">harbor-loft-email.eml</text>
+    <text x="822" y="244" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">Need guest-count range,</text>
+<text x="822" y="274" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">ceremony time,</text>
+<text x="822" y="304" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="520" fill="#24303a" letter-spacing="0">DJ / house sound direction.</text>
+
+  <rect x="1014" y="320" width="132" height="30" rx="15" fill="#e7f0ff" stroke="#2d6cdf" stroke-width="1.2"/>
+  <text x="1080" y="336" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="740" fill="#24303a" letter-spacing="0">Gmail export</text>
+
+
+
+  <rect x="329" y="418" width="856" height="180" rx="12" fill="#24303a" opacity="0.055"/>
+  <rect x="326" y="414" width="856" height="180" rx="12" fill="#edf0f3" stroke="#51606f" stroke-width="1.5"/>
+
+    <text x="356" y="456" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="820" fill="#51606f" letter-spacing="0">Agent prompt</text>
+    <text x="356" y="494" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="760" fill="#24303a" letter-spacing="0">Process the wedding source inbox. Preserve sources.</text>
+<text x="356" y="524" text-anchor="start" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="760" fill="#24303a" letter-spacing="0">Update tasks and draft replies only.</text>
+
+  <rect x="966" y="548" width="168" height="30" rx="15" fill="#ffffff" stroke="#51606f" stroke-width="1.2"/>
+  <text x="1050" y="564" text-anchor="middle" dominant-baseline="middle" font-family="Avenir Next, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="740" fill="#24303a" letter-spacing="0">raw/unprocessed/</text>
 
 
 </svg>
