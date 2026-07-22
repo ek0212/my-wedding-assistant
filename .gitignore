@@ -1,0 +1,9 @@
+.DS_Store
+private/
+*.tmp
+*.bak
+*.swp
+node_modules/
+.env
+.env.*
+!.env.example
