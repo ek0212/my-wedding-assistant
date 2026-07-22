@@ -33,6 +33,16 @@ Use it to:
 - keep Gmail and Drive findings tied back to source files
 - run daily curation so dropped-in material becomes useful
 
+## See It Working
+
+The [examples](examples/README.md) folder contains a fictional demo wedding,
+simulated agent sessions, and screenshot-style walkthroughs.
+
+[![Demo command center screenshot](examples/screenshots/command-center.svg)](examples/README.md)
+
+Use these examples to see how a messy venue email or meeting transcript becomes
+tasks, vendor state, decisions, and a draft reply.
+
 ## Visual Overview
 
 Click any diagram to open its Excalidraw source.
@@ -44,8 +54,9 @@ events, style, documents, and decisions.
 
 [![Source material to wedding command center flow](attachments/diagrams/source-flow.svg)](attachments/diagrams/source-flow.excalidraw)
 
-Emails, Drive files, PDFs, exports, and notes start as source material. The agent
-preserves originals, updates useful wiki pages, and keeps current tasks visible.
+Emails, Drive files, transcripts, meeting notes, PDFs, exports, and notes start
+as source material. The agent preserves originals, updates useful wiki pages,
+and keeps current tasks visible.
 
 [![Agent operating loop](attachments/diagrams/agent-loop.svg)](attachments/diagrams/agent-loop.excalidraw)
 
