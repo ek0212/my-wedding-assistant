@@ -77,7 +77,7 @@ function text(label, x, y, width, height, opts = {}) {
     }),
     text: label,
     fontSize,
-    fontFamily: 1,
+    fontFamily: 2,
     textAlign: opts.textAlign ?? "center",
     verticalAlign: opts.verticalAlign ?? "middle",
     containerId: null,
@@ -131,7 +131,7 @@ function excalidraw(elements) {
     elements,
     appState: {
       viewBackgroundColor: palette.paper,
-      currentItemFontFamily: 1,
+      currentItemFontFamily: 2,
       gridSize: null,
     },
     files: {},
@@ -154,7 +154,7 @@ function svgText(label, x, y, width, opts = {}) {
   return `<g>${lines
     .map(
       (line, i) =>
-        `<text x="${x + width / 2}" y="${startY + i * lineHeight}" text-anchor="middle" dominant-baseline="middle" font-family="'Segoe Print', 'Bradley Hand', 'Comic Sans MS', system-ui, sans-serif" font-size="${size}" font-weight="${opts.weight ?? 500}" fill="${opts.fill ?? palette.ink}">${esc(line)}</text>`,
+        `<text x="${x + width / 2}" y="${startY + i * lineHeight}" text-anchor="middle" dominant-baseline="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="${size}" font-weight="${opts.weight ?? 500}" fill="${opts.fill ?? palette.ink}">${esc(line)}</text>`,
     )
     .join("")}</g>`;
 }
@@ -175,8 +175,11 @@ function svgRect(label, x, y, width, height, opts = {}) {
 function svgArrow(label, x1, y1, x2, y2, opts = {}) {
   const stroke = opts.stroke ?? palette.ink;
   const labelPart = label
-    ? `<rect x="${(x1 + x2) / 2 - 78}" y="${(y1 + y2) / 2 - 20}" width="156" height="34" rx="12" fill="${palette.paper}" opacity="0.92"/>
-       ${svgText(label, (x1 + x2) / 2 - 78, (y1 + y2) / 2 - 3, 156, { size: opts.labelSize ?? 15, fill: stroke, weight: 600 })}`
+    ? svgText(label, (x1 + x2) / 2 - 78, (y1 + y2) / 2 - 3, 156, {
+        size: opts.labelSize ?? 15,
+        fill: stroke,
+        weight: 700,
+      })
     : "";
   return `
     <path d="M ${x1} ${y1} C ${(x1 + x2) / 2} ${y1}, ${(x1 + x2) / 2} ${y2}, ${x2} ${y2}" fill="none" stroke="${stroke}" stroke-width="${opts.strokeWidth ?? 3}" stroke-linecap="round" marker-end="url(#arrow-${opts.marker ?? "ink"})"/>
@@ -210,84 +213,84 @@ function svgShell(title, width, height, body) {
 
 function capabilityMap() {
   const elements = [
-    ...rect("My Wedding\nAssistant", 500, 300, 280, 120, {
+    ...rect("💍 My Wedding\nAssistant", 500, 340, 280, 120, {
       strokeColor: palette.ink,
       backgroundColor: palette.yellowFill,
       fontSize: 30,
     }),
-    ...rect("Task tracker\nowners, dates, next actions", 70, 70, 300, 110, {
+    ...rect("✅ Task tracker\nowners, dates, next actions", 70, 120, 315, 110, {
       strokeColor: palette.blue,
       backgroundColor: palette.blueFill,
       fontSize: 20,
     }),
-    ...rect("Source inbox\nemails, PDFs, exports", 490, 55, 300, 110, {
+    ...rect("📥 Source inbox\nemails, PDFs, exports", 490, 115, 300, 110, {
       strokeColor: palette.green,
       backgroundColor: palette.greenFill,
       fontSize: 20,
     }),
-    ...rect("Vendor desk\nquotes, asks, contracts", 910, 70, 300, 110, {
+    ...rect("🤝 Vendor desk\nquotes, asks, contracts", 895, 120, 315, 110, {
       strokeColor: palette.rose,
       backgroundColor: palette.roseFill,
       fontSize: 20,
     }),
-    ...rect("People hub\nguests, family, wedding party", 50, 320, 310, 110, {
+    ...rect("👥 People hub\nguests, family, wedding party", 50, 365, 330, 110, {
       strokeColor: palette.purple,
       backgroundColor: palette.purpleFill,
       fontSize: 20,
     }),
-    ...rect("Events\nceremony, reception, run of show", 920, 320, 310, 110, {
+    ...rect("🎉 Events\nceremony, reception, run of show", 900, 365, 330, 110, {
       strokeColor: palette.purple,
       backgroundColor: palette.purpleFill,
       fontSize: 20,
     }),
-    ...rect("Style\nattire, decor, mood board", 80, 565, 300, 110, {
+    ...rect("🎨 Style\nattire, decor, mood board", 80, 635, 310, 110, {
       strokeColor: palette.yellow,
       backgroundColor: palette.yellowFill,
       fontSize: 20,
     }),
-    ...rect("Documents\nDrive map, files, contracts", 490, 580, 300, 110, {
+    ...rect("📂 Documents\nDrive map, files, contracts", 490, 650, 300, 110, {
       strokeColor: palette.blue,
       backgroundColor: palette.blueFill,
       fontSize: 20,
     }),
-    ...rect("Decisions\nconfirmed, pending, stale", 900, 565, 310, 110, {
+    ...rect("📌 Decisions\nconfirmed, pending, stale", 890, 635, 330, 110, {
       strokeColor: palette.green,
       backgroundColor: palette.greenFill,
       fontSize: 20,
     }),
-    ...arrow("", 500, 325, 365, 150, { strokeColor: palette.blue }),
-    ...arrow("", 640, 300, 640, 170, { strokeColor: palette.green }),
-    ...arrow("", 780, 325, 920, 150, { strokeColor: palette.rose }),
-    ...arrow("", 500, 365, 360, 375, { strokeColor: palette.purple }),
-    ...arrow("", 780, 365, 920, 375, { strokeColor: palette.purple }),
-    ...arrow("", 520, 415, 360, 595, { strokeColor: palette.yellow }),
-    ...arrow("", 640, 420, 640, 580, { strokeColor: palette.blue }),
-    ...arrow("", 760, 415, 920, 595, { strokeColor: palette.green }),
+    ...arrow("", 500, 365, 385, 175, { strokeColor: palette.blue }),
+    ...arrow("", 640, 340, 640, 230, { strokeColor: palette.green }),
+    ...arrow("", 780, 365, 895, 175, { strokeColor: palette.rose }),
+    ...arrow("", 500, 405, 380, 420, { strokeColor: palette.purple }),
+    ...arrow("", 780, 405, 900, 420, { strokeColor: palette.purple }),
+    ...arrow("", 520, 455, 390, 690, { strokeColor: palette.yellow }),
+    ...arrow("", 640, 460, 640, 650, { strokeColor: palette.blue }),
+    ...arrow("", 760, 455, 890, 690, { strokeColor: palette.green }),
   ];
   const svg = svgShell(
     "My Wedding Assistant capability map",
     1280,
-    760,
+    820,
     `
-    ${svgText("My Wedding Assistant", 410, 42, 460, { size: 34, weight: 700 })}
+    ${svgText("💍 My Wedding Assistant", 410, 42, 460, { size: 34, weight: 800 })}
     ${svgText("A repo-aware agent keeps the moving parts tied to source-backed pages.", 300, 86, 680, { size: 18, fill: palette.muted, weight: 500 })}
-    ${svgRect("My Wedding\nAssistant", 500, 310, 280, 120, { fill: palette.yellowFill, stroke: palette.ink, size: 31, weight: 700 })}
-    ${svgRect("Task tracker\nowners, dates, next actions", 70, 92, 300, 116, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
-    ${svgRect("Source inbox\nemails, PDFs, exports", 490, 78, 300, 116, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
-    ${svgRect("Vendor desk\nquotes, asks, contracts", 910, 92, 300, 116, { fill: palette.roseFill, stroke: palette.rose, size: 20 })}
-    ${svgRect("People hub\nguests, family, wedding party", 50, 335, 310, 116, { fill: palette.purpleFill, stroke: palette.purple, size: 20 })}
-    ${svgRect("Events\nceremony, reception, run of show", 920, 335, 310, 116, { fill: palette.purpleFill, stroke: palette.purple, size: 20 })}
-    ${svgRect("Style\nattire, decor, mood board", 80, 585, 300, 116, { fill: palette.yellowFill, stroke: palette.yellow, size: 20 })}
-    ${svgRect("Documents\nDrive map, files, contracts", 490, 600, 300, 116, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
-    ${svgRect("Decisions\nconfirmed, pending, stale", 900, 585, 310, 116, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
-    ${svgArrow("", 505, 338, 370, 152, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("", 640, 308, 640, 200, { stroke: palette.green, marker: "green" })}
-    ${svgArrow("", 775, 338, 910, 152, { stroke: palette.rose, marker: "rose" })}
-    ${svgArrow("", 500, 373, 365, 393, { stroke: palette.purple })}
-    ${svgArrow("", 780, 373, 915, 393, { stroke: palette.purple })}
-    ${svgArrow("", 520, 426, 380, 640, { stroke: palette.yellow })}
-    ${svgArrow("", 640, 430, 640, 595, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("", 760, 426, 900, 640, { stroke: palette.green, marker: "green" })}
+    ${svgRect("💍 My Wedding\nAssistant", 500, 350, 280, 120, { fill: palette.yellowFill, stroke: palette.ink, size: 29, weight: 800 })}
+    ${svgRect("✅ Task tracker\nowners, dates, next actions", 70, 132, 315, 116, { fill: palette.blueFill, stroke: palette.blue, size: 19 })}
+    ${svgRect("📥 Source inbox\nemails, PDFs, exports", 490, 128, 300, 116, { fill: palette.greenFill, stroke: palette.green, size: 19 })}
+    ${svgRect("🤝 Vendor desk\nquotes, asks, contracts", 895, 132, 315, 116, { fill: palette.roseFill, stroke: palette.rose, size: 19 })}
+    ${svgRect("👥 People hub\nguests, family, wedding party", 50, 380, 330, 116, { fill: palette.purpleFill, stroke: palette.purple, size: 19 })}
+    ${svgRect("🎉 Events\nceremony, reception, run of show", 900, 380, 330, 116, { fill: palette.purpleFill, stroke: palette.purple, size: 19 })}
+    ${svgRect("🎨 Style\nattire, decor, mood board", 80, 652, 310, 116, { fill: palette.yellowFill, stroke: palette.yellow, size: 19 })}
+    ${svgRect("📂 Documents\nDrive map, files, contracts", 490, 666, 300, 116, { fill: palette.blueFill, stroke: palette.blue, size: 19 })}
+    ${svgRect("📌 Decisions\nconfirmed, pending, stale", 890, 652, 330, 116, { fill: palette.greenFill, stroke: palette.green, size: 19 })}
+    ${svgArrow("", 505, 378, 385, 190, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("", 640, 350, 640, 248, { stroke: palette.green, marker: "green" })}
+    ${svgArrow("", 775, 378, 895, 190, { stroke: palette.rose, marker: "rose" })}
+    ${svgArrow("", 500, 413, 380, 438, { stroke: palette.purple })}
+    ${svgArrow("", 780, 413, 900, 438, { stroke: palette.purple })}
+    ${svgArrow("", 520, 466, 390, 710, { stroke: palette.yellow })}
+    ${svgArrow("", 640, 470, 640, 660, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("", 760, 466, 890, 710, { stroke: palette.green, marker: "green" })}
   `,
   );
   return { elements, svg };
@@ -295,20 +298,20 @@ function capabilityMap() {
 
 function sourceFlow() {
   const elements = [
-    ...rect("Gmail\nvendor replies", 60, 100, 220, 100, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 20 }),
-    ...rect("Google Drive\nfiles + sheets", 60, 260, 220, 100, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 20 }),
-    ...rect("Local notes\nPDFs + exports", 60, 420, 220, 100, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 20 }),
-    ...rect("raw/unprocessed\nsource inbox", 360, 245, 260, 130, { strokeColor: palette.ink, backgroundColor: palette.white, fontSize: 23 }),
-    ...rect("Agent workflows\ningest, triage, draft", 700, 245, 260, 130, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 23 }),
-    ...rect("Wedding wiki\ntasks, vendors, decisions", 1040, 120, 260, 120, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 21 }),
-    ...rect("raw/processed\nreviewed archive", 1040, 405, 260, 110, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 21 }),
-    ...rect("Private mode\noptional ignored files", 360, 505, 600, 90, { strokeColor: palette.rose, backgroundColor: palette.roseFill, strokeStyle: "dashed", fontSize: 20 }),
-    ...arrow("drop in", 280, 150, 360, 280, { strokeColor: palette.blue }),
-    ...arrow("export", 280, 310, 360, 310, { strokeColor: palette.green }),
-    ...arrow("save", 280, 470, 360, 340, { strokeColor: palette.yellow }),
-    ...arrow("review", 620, 310, 700, 310, { strokeColor: palette.purple }),
-    ...arrow("curate", 960, 285, 1040, 180, { strokeColor: palette.blue }),
-    ...arrow("preserve", 960, 350, 1040, 455, { strokeColor: palette.green }),
+    ...rect("💌 Gmail\nvendor replies", 60, 130, 235, 104, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 19 }),
+    ...rect("📂 Google Drive\nfiles + sheets", 60, 285, 235, 104, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 19 }),
+    ...rect("📝 Local notes\nPDFs + exports", 60, 440, 235, 104, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 19 }),
+    ...rect("📥 raw/unprocessed\nsource inbox", 365, 275, 280, 132, { strokeColor: palette.ink, backgroundColor: palette.white, fontSize: 22 }),
+    ...rect("⚙️ Agent workflows\ningest, triage, draft", 715, 275, 280, 132, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 22 }),
+    ...rect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 145, 260, 124, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 20 }),
+    ...rect("🗃️ raw/processed\nreviewed archive", 1060, 425, 260, 112, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 20 }),
+    ...rect("🔒 Private mode\noptional ignored files", 365, 530, 630, 90, { strokeColor: palette.rose, backgroundColor: palette.roseFill, strokeStyle: "dashed", fontSize: 20 }),
+    ...arrow("drop in", 295, 182, 365, 310, { strokeColor: palette.blue }),
+    ...arrow("export", 295, 337, 365, 337, { strokeColor: palette.green }),
+    ...arrow("save", 295, 492, 365, 370, { strokeColor: palette.yellow }),
+    ...arrow("review", 645, 340, 715, 340, { strokeColor: palette.purple }),
+    ...arrow("curate", 995, 314, 1060, 205, { strokeColor: palette.blue }),
+    ...arrow("preserve", 995, 382, 1060, 482, { strokeColor: palette.green }),
   ];
   const svg = svgShell(
     "Source to command center flow",
@@ -317,20 +320,20 @@ function sourceFlow() {
     `
     ${svgText("From scattered source material to command center", 320, 45, 720, { size: 32, weight: 700 })}
     ${svgText("Raw files stay preserved. Useful facts become tasks, pages, decisions, and drafts.", 280, 90, 800, { size: 18, fill: palette.muted })}
-    ${svgRect("Gmail\nvendor replies", 60, 130, 220, 104, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
-    ${svgRect("Google Drive\nfiles + sheets", 60, 285, 220, 104, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
-    ${svgRect("Local notes\nPDFs + exports", 60, 440, 220, 104, { fill: palette.yellowFill, stroke: palette.yellow, size: 20 })}
-    ${svgRect("raw/unprocessed\nsource inbox", 360, 275, 260, 132, { fill: palette.white, stroke: palette.ink, size: 23 })}
-    ${svgRect("Agent workflows\ningest, triage, draft", 700, 275, 260, 132, { fill: palette.purpleFill, stroke: palette.purple, size: 23 })}
-    ${svgRect("Wedding wiki\ntasks, vendors, decisions", 1040, 145, 260, 124, { fill: palette.blueFill, stroke: palette.blue, size: 21 })}
-    ${svgRect("raw/processed\nreviewed archive", 1040, 425, 260, 112, { fill: palette.greenFill, stroke: palette.green, size: 21 })}
-    ${svgRect("Private mode\noptional ignored files", 360, 530, 600, 90, { fill: palette.roseFill, stroke: palette.rose, dash: "9 8", size: 20 })}
-    ${svgArrow("drop in", 280, 182, 360, 310, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("export", 280, 337, 360, 337, { stroke: palette.green, marker: "green" })}
-    ${svgArrow("save", 280, 492, 360, 370, { stroke: palette.yellow })}
-    ${svgArrow("review", 620, 340, 700, 340, { stroke: palette.purple })}
-    ${svgArrow("curate", 960, 314, 1040, 205, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("preserve", 960, 382, 1040, 482, { stroke: palette.green, marker: "green" })}
+    ${svgRect("💌 Gmail\nvendor replies", 60, 130, 235, 104, { fill: palette.blueFill, stroke: palette.blue, size: 19 })}
+    ${svgRect("📂 Google Drive\nfiles + sheets", 60, 285, 235, 104, { fill: palette.greenFill, stroke: palette.green, size: 19 })}
+    ${svgRect("📝 Local notes\nPDFs + exports", 60, 440, 235, 104, { fill: palette.yellowFill, stroke: palette.yellow, size: 19 })}
+    ${svgRect("📥 raw/unprocessed\nsource inbox", 365, 275, 280, 132, { fill: palette.white, stroke: palette.ink, size: 22 })}
+    ${svgRect("⚙️ Agent workflows\ningest, triage, draft", 715, 275, 280, 132, { fill: palette.purpleFill, stroke: palette.purple, size: 22 })}
+    ${svgRect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 145, 260, 124, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
+    ${svgRect("🗃️ raw/processed\nreviewed archive", 1060, 425, 260, 112, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
+    ${svgRect("🔒 Private mode\noptional ignored files", 365, 530, 630, 90, { fill: palette.roseFill, stroke: palette.rose, dash: "9 8", size: 20 })}
+    ${svgArrow("drop in", 295, 182, 365, 310, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("export", 295, 337, 365, 337, { stroke: palette.green, marker: "green" })}
+    ${svgArrow("save", 295, 492, 365, 370, { stroke: palette.yellow })}
+    ${svgArrow("review", 645, 340, 715, 340, { stroke: palette.purple })}
+    ${svgArrow("curate", 995, 314, 1060, 205, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("preserve", 995, 382, 1060, 482, { stroke: palette.green, marker: "green" })}
   `,
   );
   return { elements, svg };
@@ -338,18 +341,18 @@ function sourceFlow() {
 
 function agentLoop() {
   const elements = [
-    ...rect("You ask\nwhat next?", 90, 120, 240, 100, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 22 }),
-    ...rect("Agent reads\nindex + tasks + decisions", 430, 90, 300, 120, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 21 }),
-    ...rect("Checks sources\nraw inbox + Gmail/Drive", 840, 90, 300, 120, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 21 }),
-    ...rect("Updates vault\ntasks, pages, log", 840, 355, 300, 120, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 21 }),
-    ...rect("Returns useful output\nurgent list, draft, next action", 430, 385, 300, 120, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 21 }),
-    ...rect("Approval gate\nsend, book, pay, finalize", 90, 360, 240, 120, { strokeColor: palette.rose, backgroundColor: palette.roseFill, fontSize: 20 }),
-    ...arrow("ask", 330, 170, 430, 150, { strokeColor: palette.blue }),
+    ...rect("💬 You ask\nwhat next?", 90, 120, 250, 100, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 21 }),
+    ...rect("🔎 Agent reads\nindex + tasks + decisions", 430, 90, 300, 120, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 20 }),
+    ...rect("📥 Checks sources\nraw inbox + Gmail/Drive", 840, 90, 300, 120, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 20 }),
+    ...rect("📝 Updates vault\ntasks, pages, log", 840, 355, 300, 120, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 20 }),
+    ...rect("✨ Returns output\nurgent list, draft, next action", 430, 385, 300, 120, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 20 }),
+    ...rect("🛑 Approval gate\nsend, book, pay, finalize", 90, 360, 250, 120, { strokeColor: palette.rose, backgroundColor: palette.roseFill, fontSize: 19 }),
+    ...arrow("ask", 340, 182, 430, 162, { strokeColor: palette.blue }),
     ...arrow("inspect", 730, 150, 840, 150, { strokeColor: palette.purple }),
     ...arrow("curate", 990, 210, 990, 355, { strokeColor: palette.green }),
     ...arrow("summarize", 840, 415, 730, 445, { strokeColor: palette.blue }),
-    ...arrow("approve only", 430, 445, 330, 420, { strokeColor: palette.rose }),
-    ...arrow("next loop", 210, 360, 210, 220, { strokeColor: palette.yellow }),
+    ...arrow("approve only", 430, 457, 340, 432, { strokeColor: palette.rose }),
+    ...arrow("next loop", 215, 370, 215, 235, { strokeColor: palette.yellow }),
   ];
   const svg = svgShell(
     "Agent operating loop",
@@ -358,18 +361,18 @@ function agentLoop() {
     `
     ${svgText("Agent operating loop", 390, 45, 460, { size: 33, weight: 700 })}
     ${svgText("The agent can organize and draft. You approve sends, bookings, payments, and final decisions.", 220, 88, 800, { size: 18, fill: palette.muted })}
-    ${svgRect("You ask\nwhat next?", 90, 130, 240, 104, { fill: palette.blueFill, stroke: palette.blue, size: 22 })}
-    ${svgRect("Agent reads\nindex + tasks + decisions", 430, 100, 300, 124, { fill: palette.purpleFill, stroke: palette.purple, size: 21 })}
-    ${svgRect("Checks sources\nraw inbox + Gmail/Drive", 840, 100, 300, 124, { fill: palette.greenFill, stroke: palette.green, size: 21 })}
-    ${svgRect("Updates vault\ntasks, pages, log", 840, 365, 300, 124, { fill: palette.blueFill, stroke: palette.blue, size: 21 })}
-    ${svgRect("Returns useful output\nurgent list, draft, next action", 430, 395, 300, 124, { fill: palette.yellowFill, stroke: palette.yellow, size: 21 })}
-    ${svgRect("Approval gate\nsend, book, pay, finalize", 90, 370, 240, 124, { fill: palette.roseFill, stroke: palette.rose, size: 20 })}
-    ${svgArrow("ask", 330, 182, 430, 162, { stroke: palette.blue, marker: "blue" })}
+    ${svgRect("💬 You ask\nwhat next?", 90, 130, 250, 104, { fill: palette.blueFill, stroke: palette.blue, size: 21 })}
+    ${svgRect("🔎 Agent reads\nindex + tasks + decisions", 430, 100, 300, 124, { fill: palette.purpleFill, stroke: palette.purple, size: 20 })}
+    ${svgRect("📥 Checks sources\nraw inbox + Gmail/Drive", 840, 100, 300, 124, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
+    ${svgRect("📝 Updates vault\ntasks, pages, log", 840, 365, 300, 124, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
+    ${svgRect("✨ Returns output\nurgent list, draft, next action", 430, 395, 300, 124, { fill: palette.yellowFill, stroke: palette.yellow, size: 20 })}
+    ${svgRect("🛑 Approval gate\nsend, book, pay, finalize", 90, 370, 250, 124, { fill: palette.roseFill, stroke: palette.rose, size: 19 })}
+    ${svgArrow("ask", 340, 182, 430, 162, { stroke: palette.blue, marker: "blue" })}
     ${svgArrow("inspect", 730, 162, 840, 162, { stroke: palette.purple })}
     ${svgArrow("curate", 990, 224, 990, 365, { stroke: palette.green, marker: "green" })}
     ${svgArrow("summarize", 840, 427, 730, 457, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("approve only", 430, 457, 330, 432, { stroke: palette.rose, marker: "rose" })}
-    ${svgArrow("next loop", 210, 370, 210, 235, { stroke: palette.yellow })}
+    ${svgArrow("approve only", 430, 457, 340, 432, { stroke: palette.rose, marker: "rose" })}
+    ${svgArrow("next loop", 215, 370, 215, 235, { stroke: palette.yellow })}
   `,
   );
   return { elements, svg };
