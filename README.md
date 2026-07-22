@@ -33,6 +33,25 @@ Use it to:
 - keep Gmail and Drive findings tied back to source files
 - run daily curation so dropped-in material becomes useful
 
+## Visual Overview
+
+Click any diagram to open its Excalidraw source.
+
+[![My Wedding Assistant capability map](attachments/diagrams/capability-map.svg)](attachments/diagrams/capability-map.excalidraw)
+
+The repo gives an agent one command center for tasks, sources, vendors, people,
+events, style, documents, and decisions.
+
+[![Source material to wedding command center flow](attachments/diagrams/source-flow.svg)](attachments/diagrams/source-flow.excalidraw)
+
+Emails, Drive files, PDFs, exports, and notes start as source material. The agent
+preserves originals, updates useful wiki pages, and keeps current tasks visible.
+
+[![Agent operating loop](attachments/diagrams/agent-loop.svg)](attachments/diagrams/agent-loop.excalidraw)
+
+The agent can organize, draft, and maintain the vault. You still approve sending,
+booking, paying, and final decisions.
+
 ## Quick Start
 
 For feature overview and first-run prompts, see [QUICKSTART.md](QUICKSTART.md).
