@@ -162,11 +162,41 @@ function vendorDraft() {
   );
 }
 
+function codexClaudeSession() {
+  return shell(
+    "🤖 Same repo, Codex or Claude Code",
+    "The template gives both tools the same files, skills, and approval rules.",
+    `
+    ${card(80, 158, 520, 174, { fill: colors.blueFill, stroke: colors.blue })}
+    ${text("Codex", 112, 204, { size: 30, weight: 800, fill: colors.blue })}
+    ${text("Reads AGENTS.md\nUses .agents/skills/\nEdits the wedding vault", 112, 252, { size: 20 })}
+    ${pill("OpenAI-style agent", 380, 198, { width: 178, fill: colors.white, stroke: colors.blue })}
+
+    ${card(680, 158, 520, 174, { fill: colors.purpleFill, stroke: colors.purple })}
+    ${text("Claude Code", 712, 204, { size: 30, weight: 800, fill: colors.purple })}
+    ${text("Reads CLAUDE.md\nFollows AGENTS.md\nUses same workflows", 712, 252, { size: 20 })}
+    ${pill("Claude-compatible", 958, 198, { width: 178, fill: colors.white, stroke: colors.purple })}
+
+    ${card(80, 390, 1120, 170, { fill: colors.white, stroke: colors.line })}
+    ${text("User prompt", 112, 430, { size: 24, weight: 800 })}
+    ${text("Process the wedding source inbox, update tasks, and draft the vendor reply.", 112, 486, { size: 27, weight: 700, fill: colors.ink })}
+
+    ${card(80, 604, 350, 70, { fill: colors.greenFill, stroke: colors.green })}
+    ${text("✅ tasks updated", 112, 642, { size: 21, weight: 800 })}
+    ${card(465, 604, 350, 70, { fill: colors.yellowFill, stroke: colors.yellow })}
+    ${text("📌 decisions tracked", 497, 642, { size: 21, weight: 800 })}
+    ${card(850, 604, 350, 70, { fill: colors.roseFill, stroke: colors.rose })}
+    ${text("🛑 send needs approval", 882, 642, { size: 21, weight: 800 })}
+    `,
+  );
+}
+
 function write(name, svg) {
   writeFileSync(join(OUT_DIR, name), `${svg.split("\n").map((line) => line.trimEnd()).join("\n").trimEnd()}\n`);
 }
 
 mkdirSync(OUT_DIR, { recursive: true });
+write("codex-claude-session.svg", codexClaudeSession());
 write("command-center.svg", commandCenter());
 write("source-inbox.svg", sourceInbox());
 write("task-tracker.svg", taskTracker());

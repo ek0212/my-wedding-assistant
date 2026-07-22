@@ -8,6 +8,8 @@ agent can do after reading this template.
 
 ## See It Working
 
+![Codex or Claude Code session screenshot](screenshots/codex-claude-session.svg)
+
 ![Command center screenshot](screenshots/command-center.svg)
 
 ![Source inbox screenshot](screenshots/source-inbox.svg)
