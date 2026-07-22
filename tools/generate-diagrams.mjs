@@ -212,6 +212,7 @@ function svgShell(title, width, height, body) {
 }
 
 function capabilityMap() {
+  seq = 0;
   const elements = [
     ...rect("💍 My Wedding\nAssistant", 500, 340, 280, 120, {
       strokeColor: palette.ink,
@@ -297,49 +298,55 @@ function capabilityMap() {
 }
 
 function sourceFlow() {
+  seq = 0;
   const elements = [
-    ...rect("💌 Gmail\nvendor replies", 60, 130, 235, 104, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 19 }),
-    ...rect("📂 Google Drive\nfiles + sheets", 60, 285, 235, 104, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 19 }),
-    ...rect("📝 Local notes\nPDFs + exports", 60, 440, 235, 104, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 19 }),
-    ...rect("📥 raw/unprocessed\nsource inbox", 365, 275, 280, 132, { strokeColor: palette.ink, backgroundColor: palette.white, fontSize: 22 }),
-    ...rect("⚙️ Agent workflows\ningest, triage, draft", 715, 275, 280, 132, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 22 }),
-    ...rect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 145, 260, 124, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 20 }),
-    ...rect("🗃️ raw/processed\nreviewed archive", 1060, 425, 260, 112, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 20 }),
-    ...rect("🔒 Private mode\noptional ignored files", 365, 530, 630, 90, { strokeColor: palette.rose, backgroundColor: palette.roseFill, strokeStyle: "dashed", fontSize: 20 }),
-    ...arrow("drop in", 295, 182, 365, 310, { strokeColor: palette.blue }),
-    ...arrow("export", 295, 337, 365, 337, { strokeColor: palette.green }),
-    ...arrow("save", 295, 492, 365, 370, { strokeColor: palette.yellow }),
-    ...arrow("review", 645, 340, 715, 340, { strokeColor: palette.purple }),
-    ...arrow("curate", 995, 314, 1060, 205, { strokeColor: palette.blue }),
-    ...arrow("preserve", 995, 382, 1060, 482, { strokeColor: palette.green }),
+    ...rect("💌 Gmail\nvendor replies", 60, 125, 235, 96, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 18 }),
+    ...rect("📂 Google Drive\nfiles + sheets", 60, 255, 235, 96, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 18 }),
+    ...rect("🎙️ Transcripts\nrecordings + meetings", 60, 385, 235, 96, { strokeColor: palette.rose, backgroundColor: palette.roseFill, fontSize: 18 }),
+    ...rect("📝 Local files\nnotes, PDFs, exports", 60, 515, 235, 96, { strokeColor: palette.yellow, backgroundColor: palette.yellowFill, fontSize: 18 }),
+    ...rect("📥 raw/unprocessed\nsource inbox", 365, 330, 280, 132, { strokeColor: palette.ink, backgroundColor: palette.white, fontSize: 22 }),
+    ...rect("⚙️ Agent workflows\ningest, triage, draft", 715, 330, 280, 132, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 22 }),
+    ...rect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 180, 260, 124, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 20 }),
+    ...rect("🗃️ raw/processed\nreviewed archive", 1060, 510, 260, 112, { strokeColor: palette.green, backgroundColor: palette.greenFill, fontSize: 20 }),
+    ...rect("🔒 Private mode\noptional ignored files", 365, 650, 630, 90, { strokeColor: palette.rose, backgroundColor: palette.roseFill, strokeStyle: "dashed", fontSize: 20 }),
+    ...arrow("drop in", 295, 173, 365, 350, { strokeColor: palette.blue }),
+    ...arrow("export", 295, 303, 365, 378, { strokeColor: palette.green }),
+    ...arrow("transcribe", 295, 433, 365, 406, { strokeColor: palette.rose }),
+    ...arrow("save", 295, 563, 365, 434, { strokeColor: palette.yellow }),
+    ...arrow("review", 645, 396, 715, 396, { strokeColor: palette.purple }),
+    ...arrow("curate", 995, 369, 1060, 242, { strokeColor: palette.blue }),
+    ...arrow("preserve", 995, 430, 1060, 566, { strokeColor: palette.green }),
   ];
   const svg = svgShell(
     "Source to command center flow",
     1360,
-    680,
+    780,
     `
     ${svgText("From scattered source material to command center", 320, 45, 720, { size: 32, weight: 700 })}
     ${svgText("Raw files stay preserved. Useful facts become tasks, pages, decisions, and drafts.", 280, 90, 800, { size: 18, fill: palette.muted })}
-    ${svgRect("💌 Gmail\nvendor replies", 60, 130, 235, 104, { fill: palette.blueFill, stroke: palette.blue, size: 19 })}
-    ${svgRect("📂 Google Drive\nfiles + sheets", 60, 285, 235, 104, { fill: palette.greenFill, stroke: palette.green, size: 19 })}
-    ${svgRect("📝 Local notes\nPDFs + exports", 60, 440, 235, 104, { fill: palette.yellowFill, stroke: palette.yellow, size: 19 })}
-    ${svgRect("📥 raw/unprocessed\nsource inbox", 365, 275, 280, 132, { fill: palette.white, stroke: palette.ink, size: 22 })}
-    ${svgRect("⚙️ Agent workflows\ningest, triage, draft", 715, 275, 280, 132, { fill: palette.purpleFill, stroke: palette.purple, size: 22 })}
-    ${svgRect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 145, 260, 124, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
-    ${svgRect("🗃️ raw/processed\nreviewed archive", 1060, 425, 260, 112, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
-    ${svgRect("🔒 Private mode\noptional ignored files", 365, 530, 630, 90, { fill: palette.roseFill, stroke: palette.rose, dash: "9 8", size: 20 })}
-    ${svgArrow("drop in", 295, 182, 365, 310, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("export", 295, 337, 365, 337, { stroke: palette.green, marker: "green" })}
-    ${svgArrow("save", 295, 492, 365, 370, { stroke: palette.yellow })}
-    ${svgArrow("review", 645, 340, 715, 340, { stroke: palette.purple })}
-    ${svgArrow("curate", 995, 314, 1060, 205, { stroke: palette.blue, marker: "blue" })}
-    ${svgArrow("preserve", 995, 382, 1060, 482, { stroke: palette.green, marker: "green" })}
+    ${svgRect("💌 Gmail\nvendor replies", 60, 125, 235, 96, { fill: palette.blueFill, stroke: palette.blue, size: 18 })}
+    ${svgRect("📂 Google Drive\nfiles + sheets", 60, 255, 235, 96, { fill: palette.greenFill, stroke: palette.green, size: 18 })}
+    ${svgRect("🎙️ Transcripts\nrecordings + meetings", 60, 385, 235, 96, { fill: palette.roseFill, stroke: palette.rose, size: 18 })}
+    ${svgRect("📝 Local files\nnotes, PDFs, exports", 60, 515, 235, 96, { fill: palette.yellowFill, stroke: palette.yellow, size: 18 })}
+    ${svgRect("📥 raw/unprocessed\nsource inbox", 365, 330, 280, 132, { fill: palette.white, stroke: palette.ink, size: 22 })}
+    ${svgRect("⚙️ Agent workflows\ningest, triage, draft", 715, 330, 280, 132, { fill: palette.purpleFill, stroke: palette.purple, size: 22 })}
+    ${svgRect("🗂️ Wedding wiki\ntasks, vendors, decisions", 1060, 180, 260, 124, { fill: palette.blueFill, stroke: palette.blue, size: 20 })}
+    ${svgRect("🗃️ raw/processed\nreviewed archive", 1060, 510, 260, 112, { fill: palette.greenFill, stroke: palette.green, size: 20 })}
+    ${svgRect("🔒 Private mode\noptional ignored files", 365, 650, 630, 90, { fill: palette.roseFill, stroke: palette.rose, dash: "9 8", size: 20 })}
+    ${svgArrow("drop in", 295, 173, 365, 350, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("export", 295, 303, 365, 378, { stroke: palette.green, marker: "green" })}
+    ${svgArrow("transcribe", 295, 433, 365, 406, { stroke: palette.rose, marker: "rose" })}
+    ${svgArrow("save", 295, 563, 365, 434, { stroke: palette.yellow })}
+    ${svgArrow("review", 645, 396, 715, 396, { stroke: palette.purple })}
+    ${svgArrow("curate", 995, 369, 1060, 242, { stroke: palette.blue, marker: "blue" })}
+    ${svgArrow("preserve", 995, 430, 1060, 566, { stroke: palette.green, marker: "green" })}
   `,
   );
   return { elements, svg };
 }
 
 function agentLoop() {
+  seq = 0;
   const elements = [
     ...rect("💬 You ask\nwhat next?", 90, 120, 250, 100, { strokeColor: palette.blue, backgroundColor: palette.blueFill, fontSize: 21 }),
     ...rect("🔎 Agent reads\nindex + tasks + decisions", 430, 90, 300, 120, { strokeColor: palette.purple, backgroundColor: palette.purpleFill, fontSize: 20 }),
@@ -382,7 +389,7 @@ function writeDiagram(slug, title, diagram) {
   const excalidrawPath = join(OUT_DIR, `${slug}.excalidraw`);
   const svgPath = join(OUT_DIR, `${slug}.svg`);
   writeFileSync(excalidrawPath, `${JSON.stringify(excalidraw(diagram.elements), null, 2)}\n`);
-  writeFileSync(svgPath, diagram.svg);
+  writeFileSync(svgPath, `${diagram.svg.split("\n").map((line) => line.trimEnd()).join("\n").trimEnd()}\n`);
 }
 
 mkdirSync(OUT_DIR, { recursive: true });

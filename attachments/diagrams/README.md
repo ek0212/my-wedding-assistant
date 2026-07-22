@@ -20,6 +20,7 @@ Show how My Wedding Assistant works as a wedding command center:
 - Task tracker.
 - Decisions tracker.
 - Optional Gmail and Google Drive connectors.
+- Recording transcripts and meeting notes.
 - Optional private mode.
 
 ## Boundaries
@@ -31,7 +32,8 @@ Show how My Wedding Assistant works as a wedding command center:
 
 ## Flows
 
-- Source files enter `raw/unprocessed/`.
+- Source files, recording transcripts, and meeting notes enter
+  `raw/unprocessed/`.
 - Agent workflows extract durable facts.
 - Current planning state lands in `wiki/`.
 - Reviewed source files move to `raw/processed/`.
