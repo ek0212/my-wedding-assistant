@@ -35,6 +35,8 @@ Use it to:
 
 ## Quick Start
 
+For feature overview and first-run prompts, see [QUICKSTART.md](QUICKSTART.md).
+
 1. Copy this repo into a new private or public folder.
 2. Open the folder in Codex, Claude Code, or another agent that can read repo files.
 3. Ask:
