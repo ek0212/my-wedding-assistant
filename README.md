@@ -1,74 +1,49 @@
 # My Wedding Assistant
 
-Blank wedding command-center repo for people planning a wedding with a coding
-agent such as Codex, Claude Code, or another repo-aware assistant.
+Blank wedding command center for planning with Codex, Claude Code, or another
+repo-aware agent.
 
-It is not a wedding app. It is a local, editable vault that gives an agent a
-clear place to put notes, decisions, vendor details, guest logistics, documents,
-and next actions.
-
-This template was inspired by planning a real wedding with an agent-maintained
-second brain. No private wedding details or anonymized examples are included.
+This is not a wedding app. It is a local vault for notes, source files,
+decisions, vendor state, guest logistics, documents, drafts, and next actions.
+No private wedding details or anonymized examples are included.
 
 ## What This Is
 
-My Wedding Assistant keeps one reliable planning system:
+One planning loop:
 
 ```text
-new notes, emails, PDFs, exports, screenshots
-  -> raw/unprocessed/
-  -> reviewed by you or your agent
-  -> useful summaries in wiki/
-  -> original sources preserved in raw/processed/
-  -> task tracker, decisions, and index updated
+source files -> raw/unprocessed/ -> wiki/ updates -> raw/processed/
 ```
 
 Use it to:
 
-- collect messy wedding material
-- keep one task tracker
+- collect emails, PDFs, exports, screenshots, and notes
+- maintain one task tracker and decision log
 - draft guest, vendor, and family messages
-- track decisions that may go stale
-- prepare questions for venues and vendors
-- keep Gmail and Drive findings tied back to source files
-- run daily curation so dropped-in material becomes useful
+- preserve sources while keeping summaries useful
+- run daily curation on new material
 
 ## See It Working
 
-The [examples](examples/README.md) folder contains a fictional demo wedding,
-simulated agent sessions, and screenshot-style walkthroughs.
+[examples](examples/README.md) contains fictional demo data, simulated agent
+sessions, and walkthroughs.
 
 [![Demo command center screenshot](examples/screenshots/command-center.svg)](examples/README.md)
 
-Use these examples to see how a messy venue email or meeting transcript becomes
-tasks, vendor state, decisions, and a draft reply.
-
-## Visual Overview
-
-Click any diagram to open its Excalidraw source.
+## Diagrams
 
 [![My Wedding Assistant capability map](attachments/diagrams/capability-map.svg)](attachments/diagrams/capability-map.excalidraw)
 
-The repo gives an agent one command center for tasks, sources, vendors, people,
-events, style, documents, and decisions.
-
 [![Source material to wedding command center flow](attachments/diagrams/source-flow.svg)](attachments/diagrams/source-flow.excalidraw)
-
-Emails, Drive files, transcripts, meeting notes, PDFs, exports, and notes start
-as source material. The agent preserves originals, updates useful wiki pages,
-and keeps current tasks visible.
 
 [![Agent operating loop](attachments/diagrams/agent-loop.svg)](attachments/diagrams/agent-loop.excalidraw)
 
-The agent can organize, draft, and maintain the vault. You still approve sending,
-booking, paying, and final decisions.
-
 ## Quick Start
 
-For feature overview and first-run prompts, see [QUICKSTART.md](QUICKSTART.md).
+See [QUICKSTART.md](QUICKSTART.md) for first-run prompts and feature overview.
 
-1. Copy this repo into a new private or public folder.
-2. Open the folder in Codex, Claude Code, or another agent that can read repo files.
+1. Copy repo into a private or public folder.
+2. Open folder in Codex, Claude Code, or another repo-aware agent.
 3. Ask:
 
 ```text
@@ -78,80 +53,30 @@ Ask the required setup questions before editing.
 ```
 
 4. Add source material to `raw/unprocessed/`.
-5. Ask your agent to process the inbox.
-6. Run the daily curation automation from `.agents/automations/daily-curation.md`.
+5. Ask agent to process inbox or run `.agents/automations/daily-curation.md`.
 
-## Agent Support
+## Key Files
 
-- `AGENTS.md` is the main contract for Codex and other OpenAI-style coding agents.
-- `CLAUDE.md` tells Claude Code to use the same contract and skills.
-- `.agents/skills/` contains portable Markdown workflows.
-- `.agents/automations/daily-curation.md` contains a scheduler-neutral prompt.
+- `AGENTS.md`: main agent contract
+- `CLAUDE.md`: Claude Code entrypoint
+- `.agents/skills/`: portable wedding workflows
+- `.agents/automations/daily-curation.md`: recurring curation prompt
+- `schema/tool-connections.md`: Gmail and Drive connection guidance
 
-The repo is tool-neutral by design. If your agent has Gmail or Google Drive
-connectors, it should use them. If it does not, it should ask you to connect
-them or export files into `raw/unprocessed/`.
+## Folders
 
-## Connect Gmail And Drive
+- `raw/unprocessed/`: new source material
+- `raw/processed/`: reviewed originals
+- `wiki/`: maintained command center
+- `schema/`: operating rules and setup docs
+- `.agents/`: skills and automations
+- `attachments/`: linked supporting files
 
-Ask your agent:
+## Safety
 
-```text
-Help me connect Gmail and Google Drive for this wedding vault.
-Use schema/tool-connections.md and do not ask me to paste passwords, OAuth
-tokens, or API keys into chat.
-```
+Agent can organize, draft, and maintain vault state. You still approve sending,
+booking, paying, deleting sources, and final wedding decisions.
 
-Expected setup:
-
-- Gmail for vendor emails, guest replies, travel confirmations, and contracts.
-- Google Drive for guest lists, contracts, mood boards, venue files, and exports.
-- Local raw files when connectors are unavailable.
-
-## Privacy Choice
-
-Default mode keeps wedding files in normal tracked folders. During setup, the
-agent should ask whether you want private mode for guest lists, contracts, legal
-documents, email exports, and payment records.
-
-Private mode routes sensitive working files into ignored `private/`.
-
-## Core Folders
-
-```text
-raw/unprocessed/   new source material
-raw/processed/     reviewed originals
-wiki/              maintained wedding command center
-schema/            operating model and setup docs
-.agents/           portable skills and automations
-attachments/       supporting files linked from sources or wiki pages
-```
-
-## Blank Wiki
-
-The starter wiki uses broad categories:
-
-- `planning`
-- `people`
-- `places`
-- `vendors`
-- `events`
-- `style`
-- `documents`
-- `decisions`
-- `archive`
-
-No budget category is included by default. Add one only if you want money
-tracking as a first-class planning area.
-
-## First Useful Outcome
-
-After setup, you should be able to ask:
-
-```text
-What should we work on next?
-```
-
-The agent should return urgent tasks, missing source material, stale decisions,
-and concrete next actions. It should also update the repo when new durable
-facts, decisions, or tasks appear.
+Setup asks whether sensitive files should live in ignored `private/`. Sensitive
+examples include guest lists, contracts, legal documents, email exports, payment
+records, IDs, addresses, and phone numbers.
