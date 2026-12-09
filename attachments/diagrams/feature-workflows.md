@@ -24,7 +24,7 @@ workflows rather than deployed infrastructure.
 | Trivia questions, topics, style, and photos | `.agents/skills/trivia-night-deck/SKILL.md:8-14` |
 | Question and answer slides, editable PowerPoint, and replaceable images | `.agents/skills/trivia-night-deck/SKILL.md:18-29` |
 | User-led Google Slides import | `.agents/skills/trivia-night-deck/SKILL.md:33-38` |
-| Quickstart examples and first-run prompts | `QUICKSTART.md:164-199` |
+| Quickstart feature prompts | [Seating chart and place cards](../../QUICKSTART.md#seating-chart-and-place-cards), [Trivia night](../../QUICKSTART.md#trivia-night) |
 
 ## Data Contracts
 

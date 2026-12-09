@@ -26,13 +26,6 @@ Use it to:
 - preserve sources while keeping summaries useful
 - run daily curation on new material
 
-## See It Working
-
-[examples](examples/README.md) contains fictional demo data, simulated agent
-sessions, and walkthroughs.
-
-[![Demo command center screenshot](examples/screenshots/command-center.svg)](examples/README.md)
-
 ## Diagrams
 
 [![My Wedding Assistant capability map](attachments/diagrams/capability-map.svg)](attachments/diagrams/capability-map.excalidraw)

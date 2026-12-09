@@ -15,18 +15,6 @@ maintain with you.
 - Daily curation prompt in `.agents/automations/daily-curation.md`.
 - Setup docs for optional connectors in `schema/tool-connections.md`.
 - Optional private file routing documented in `schema/privacy-options.md`.
-- Fictional demo sessions and screenshots in `examples/`.
-
-## See It Working
-
-Open [examples/README.md](examples/README.md) for a fictional wedding demo with:
-
-- simulated setup session
-- vendor email ingest
-- meeting transcript ingest
-- "what next" planning answer
-- vendor reply draft
-- screenshot-style walkthroughs
 
 ## First Setup
 
