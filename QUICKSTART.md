@@ -170,6 +170,9 @@ Ask:
 
 ```text
 Use .agents/skills/seating-chart-and-place-cards/SKILL.md.
+First, ask me anything you need for an accurate layout, such as room size,
+table shape and size, where the dance floor and bar go, and who needs special
+seating.
 Reconcile my guest export in raw/unprocessed/ with the meal choices and
 allergies I give you. Keep only guests who are attending.
 We have [10] tables of [10]. Keep couples and families together.

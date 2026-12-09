@@ -15,6 +15,28 @@ Build print files. User reviews before printing.
 - Print target: FedEx or another print shop, or a home printer.
 - Card stock: Avery product number, tent card size, or flat card size.
 
+## Intake Questions
+
+Before drafting, check the wiki for answers. Ask only for what is missing, in
+one grouped message. Do not guess room sizes or table capacities.
+
+| Topic | Ask |
+|---|---|
+| Room | Room length and width, or the venue floor plan PDF. Indoor or outdoor, and the rain backup layout. |
+| Fixed features | Where the dance floor, stage or DJ, bar, buffet, cake table, doors, restrooms, pillars, and windows or ocean view sit. |
+| Tables | Table shape and size, such as 60 in round or 8 ft banquet. Seats per table, as confirmed by the venue. Head table or sweetheart table. Table names or numbers. |
+| Guests | Which file is the final RSVP source. Plus-ones and children, with ages. Kids table, high chairs, or vendor meals. |
+| Placement needs | Wheelchair access, guests who need to sit near exits or restrooms, older guests to seat away from speakers, and anyone to keep apart. |
+| Meals | Meal options and their short labels or icons. Kids meal. Whether meals were preselected or are served buffet style. |
+| Allergies | Each allergy and its severity. Whether the chart is for guests or only for catering staff. |
+| Display | Who reads the chart. Sort by table or by last name. Poster size and orientation. Easel or frame size. |
+| Cards | Card stock product number. Name format, such as full name or Mr. and Mrs. Table number on cards. Spare blank cards. |
+| Style | Wedding colors as hex codes, fonts, motif, and language for headings. |
+| Deadlines | Final RSVP date, the date the venue needs the floor plan, and the print shop's turnaround time. |
+
+If the user only wants a quick sample, use placeholder values and label them as
+placeholders on the output.
+
 ## Workflow
 
 1. Store guest data in `private/` when private mode is on.
