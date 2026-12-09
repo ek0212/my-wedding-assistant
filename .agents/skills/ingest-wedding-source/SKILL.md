@@ -1,6 +1,6 @@
 ---
 name: ingest-wedding-source
-description: Process wedding source material into the command center. Use for notes, emails, PDFs, contracts, guest exports, Drive files, screenshots, transcripts, and pasted planning dumps.
+description: Process wedding source material into the command center. Use for notes, emails, PDFs, contracts, guest exports, Drive files, screenshots, transcripts, playlist notes, layout sketches, mood-board images, and pasted planning dumps.
 ---
 
 Preserve source first. Curate only durable planning state.

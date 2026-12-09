@@ -13,7 +13,7 @@ maintain with you.
 - Reviewed source archive in `raw/processed/`.
 - Portable agent workflows in `.agents/skills/`.
 - Daily curation prompt in `.agents/automations/daily-curation.md`.
-- Setup docs for Gmail and Google Drive in `schema/tool-connections.md`.
+- Setup docs for optional connectors in `schema/tool-connections.md`.
 - Optional private file routing documented in `schema/privacy-options.md`.
 - Fictional demo sessions and screenshots in `examples/`.
 
@@ -31,7 +31,8 @@ Open [examples/README.md](examples/README.md) for a fictional wedding demo with:
 ## First Setup
 
 Open this repo in Codex, Claude Code, or another agent that can read and edit
-repo files.
+repo files. Obsidian is optional if you want to browse the Markdown wiki
+yourself.
 
 Ask:
 
@@ -48,8 +49,8 @@ The agent should ask for:
 - venue, city, or planning location
 - planning stage
 - privacy preference
-- Gmail scope, if you want email sync
-- Google Drive folder, if you want Drive sync
+- connector scope, if you want Gmail, Google Drive, Spotify, or other source
+  sync
 - whether to run daily curation
 
 ## Core Features
@@ -89,7 +90,11 @@ Drop new material into `raw/unprocessed/`:
 - guest-list exports
 - contracts
 - planning notes
+- voice memo transcripts
 - meeting notes
+- layout sketches
+- mood-board images
+- playlist notes
 - PDFs
 
 Ask:
@@ -108,18 +113,20 @@ choices.
 
 This keeps old plans from resurfacing after you change direction.
 
-### Gmail And Drive
+### Connectors
 
 Ask:
 
 ```text
-Help me connect Gmail and Google Drive for this wedding vault.
+Help me connect wedding-relevant tools for this vault.
 Use schema/tool-connections.md.
 ```
 
-The agent should use available platform connectors. If connectors are missing,
-it should ask you to connect them through your agent platform or export files
-into `raw/unprocessed/`.
+The agent should use available platform connectors for wedding-relevant sources.
+Useful examples include Gmail for vendor threads, Google Drive for shared files,
+and Spotify for playlist work. If connectors are missing, the agent should ask
+you to connect them through your agent platform or export files into
+`raw/unprocessed/`.
 
 Do not paste passwords, OAuth tokens, API keys, cookies, or recovery codes into
 chat.
@@ -153,6 +160,43 @@ Draft a guest reminder using the current RSVP and travel info.
 
 The agent should use `.agents/skills/draft-wedding-message/SKILL.md` and local
 wiki facts.
+
+### Seating Chart And Place Cards
+
+Drop your guest export, such as a Zola CSV, into `raw/unprocessed/`. Add any
+allergy or meal notes guests sent you.
+
+Ask:
+
+```text
+Use .agents/skills/seating-chart-and-place-cards/SKILL.md.
+Reconcile my guest export in raw/unprocessed/ with the meal choices and
+allergies I give you. Keep only guests who are attending.
+We have [10] tables of [10]. Keep couples and families together.
+Show me the table assignments first. Then make a seating chart PDF I can print
+as a 24 x 36 poster at FedEx, with each guest's meal and any allergy, and place
+cards for Avery [5302] tent cards with each guest's name and table number.
+```
+
+The agent should flag unmatched names and missing meals before building, then
+render and check both PDFs.
+
+### Trivia Night
+
+Write your own questions. The agent builds the deck.
+
+Ask:
+
+```text
+Use .agents/skills/trivia-night-deck/SKILL.md.
+Make a trivia deck for our [welcome party] that I can open in Google Slides.
+Use these questions and answers: [paste]. Give each question a question slide
+and an answer reveal slide, with image placeholders I can swap for our photos.
+Use [colors] and keep it to [N] slides.
+```
+
+The agent should return an editable `.pptx`. Upload it to Google Drive, open it
+with Google Slides, and choose File, then Save as Google Slides.
 
 ## Useful Agent Prompts
 

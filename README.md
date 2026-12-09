@@ -20,6 +20,9 @@ Use it to:
 - collect emails, PDFs, exports, screenshots, and notes
 - maintain one task tracker and decision log
 - draft guest, vendor, and family messages
+- build a printable seating chart and place cards from a guest export
+- build a trivia night deck for Google Slides or PowerPoint
+- work with optional connectors such as Gmail, Google Drive, and Spotify
 - preserve sources while keeping summaries useful
 - run daily curation on new material
 
@@ -43,7 +46,8 @@ sessions, and walkthroughs.
 See [QUICKSTART.md](QUICKSTART.md) for first-run prompts and feature overview.
 
 1. Copy repo into a private or public folder.
-2. Open folder in Codex, Claude Code, or another repo-aware agent.
+2. Open folder in Codex, Claude Code, or another repo-aware agent. Obsidian is
+   optional if you want a Markdown-native view.
 3. Ask:
 
 ```text
@@ -61,7 +65,7 @@ Ask the required setup questions before editing.
 - `CLAUDE.md`: Claude Code entrypoint
 - `.agents/skills/`: portable wedding workflows
 - `.agents/automations/daily-curation.md`: recurring curation prompt
-- `schema/tool-connections.md`: Gmail and Drive connection guidance
+- `schema/tool-connections.md`: connector guidance
 
 ## Folders
 
@@ -71,6 +75,10 @@ Ask the required setup questions before editing.
 - `schema/`: operating rules and setup docs
 - `.agents/`: skills and automations
 - `attachments/`: linked supporting files
+
+Typical sources include vendor emails, Drive files, guest-list exports, voice
+memo transcripts, meeting notes, contracts, playlist notes, layout sketches,
+mood-board images, and screenshots.
 
 ## Safety
 

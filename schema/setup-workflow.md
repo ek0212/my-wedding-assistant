@@ -22,8 +22,7 @@ Ask before editing:
 - Venue or city, if known.
 - Planning stage.
 - Whether daily curation should run.
-- Whether Gmail should be connected.
-- Whether Google Drive should be connected.
+- Whether source connectors should be connected.
 - Whether sensitive source files should use ignored `private/`.
 
 Optional:
@@ -32,6 +31,8 @@ Optional:
 - Wedding planner or coordinator.
 - Main planning email.
 - Drive folder name.
+- Spotify playlist names.
+- Media or image folder names.
 - Guest-list source.
 - Main vendor categories already in motion.
 

@@ -18,10 +18,11 @@ material, update `wiki/planning/todo.md`, update affected wiki pages, move
 reviewed non-private sources to `raw/processed/`, update `wiki/index.md` when
 navigation changes, and append meaningful work to `wiki/log.md`.
 
-Flag overdue and near-term tasks using current date. If Gmail or Google Drive
-tools are connected, check only wedding-relevant threads or files requested by
-the user or listed in setup docs. If tools are unavailable, state that connector
-sync was skipped and continue from local files.
+Flag overdue and near-term tasks using current date. If source tools such as
+Gmail, Google Drive, or Spotify are connected, check only wedding-relevant
+threads, files, playlists, or media requested by the user or listed in setup
+docs. If tools are unavailable, state that connector sync was skipped and
+continue from local files.
 
 Do not send messages, book anything, pay anything, delete sources, finalize
 decisions, or make broad taxonomy changes without user approval.

@@ -16,8 +16,8 @@ Ask concise questions before editing:
 - preferred task status labels, or accept defaults
 - whether guest lists, contracts, legal docs, email exports, payment records,
   addresses, and travel confirmations should route to ignored `private/`
-- Gmail account or label/query to use for wedding mail, if connector exists
-- Drive folder or folder name to use for wedding files, if connector exists
+- connector scopes to use for wedding sources, such as Gmail labels, Drive
+  folders, Spotify playlists, or media folders, if connectors exist
 - whether daily curation should be configured now
 
 If user wants to skip details, keep placeholders and continue.
@@ -34,14 +34,14 @@ If user wants to skip details, keep placeholders and continue.
    pages only when user provided facts.
 6. If privacy mode is enabled, create `private/` locally and store sensitive
    working files there.
-7. If Gmail or Drive connectors exist, test narrow access only after user points
-   to account, labels, folders, or search terms.
+7. If connectors exist, test narrow access only after user points to accounts,
+   labels, folders, playlists, file names, or search terms.
 8. Add first `wiki/log.md` entry describing setup choices and open questions.
 
 ## Do Not
 
 - Invent wedding details.
-- Pull emails or Drive files broadly without a wedding-specific target.
+- Pull account content broadly without a wedding-specific target.
 - Ask user to paste credentials.
 - Delete starter pages during bootstrap.
 - Create budget category unless user asks.

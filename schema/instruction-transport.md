@@ -22,6 +22,7 @@ agents.
 
 ## Connector Portability
 
-Agents should first inspect available tools. If Gmail or Drive connectors exist,
-use them. If not, ask user to connect them through their platform or export files
-to `raw/unprocessed/`.
+Agents should first inspect available tools. If wedding-relevant connectors
+exist, use them with narrow user-approved scope. Examples include Gmail, Google
+Drive, Spotify, Docs, Sheets, and image folders. If tools are missing, ask user
+to connect them through their platform or export files to `raw/unprocessed/`.

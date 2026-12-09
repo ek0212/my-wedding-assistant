@@ -13,7 +13,7 @@ Keep wedding command center useful without broad rewrites.
 - `wiki/planning/todo.md`.
 - `wiki/decisions/decisions.md`.
 - New files in `raw/unprocessed/`.
-- Connected Gmail or Google Drive tools, when available and relevant.
+- Connected source tools, when available and relevant.
 
 ## Workflow
 
@@ -29,11 +29,12 @@ Keep wedding command center useful without broad rewrites.
 
 ## Connector Scope
 
-Use Gmail or Drive only when:
+Use source connectors only when:
 
 - user requested sync
-- setup docs identify specific wedding accounts, folders, or query targets
-- local tracker says a source is waiting in email or Drive
+- setup docs identify specific wedding accounts, folders, playlists, files, or
+  query targets
+- local tracker says a source is waiting in a connected tool
 
 If connector unavailable, record skipped sync. Do not ask for tokens.
 

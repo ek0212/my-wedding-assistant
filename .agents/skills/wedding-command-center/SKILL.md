@@ -23,6 +23,9 @@ Make wedding state actionable.
 5. Keep outputs short enough to use.
 6. Use `.agents/skills/draft-wedding-message/SKILL.md` for message copy.
 7. Use `.agents/skills/ingest-wedding-source/SKILL.md` for source processing.
+8. Use `.agents/skills/seating-chart-and-place-cards/SKILL.md` for seating
+   charts and place cards.
+9. Use `.agents/skills/trivia-night-deck/SKILL.md` for trivia decks.
 
 ## Task Triage
 

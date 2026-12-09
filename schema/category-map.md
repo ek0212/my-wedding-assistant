@@ -21,10 +21,11 @@ wiki/
 
 - `planning/` - task tracker, timeline, setup, priorities, packing, logistics.
 - `people/` - guests, wedding party, family helpers, contacts.
-- `places/` - venue, hotels, travel, transportation, local logistics.
+- `places/` - venue, hotels, travel, transportation, local logistics, layout
+  measurements.
 - `vendors/` - any provider, package, quote, contract status, open ask.
 - `events/` - ceremony, reception, rehearsal, welcome party, after-party, music,
-  run of show.
+  playlists, song preferences, run of show.
 - `style/` - attire, decor, mood board, flowers, beauty, favors, visual details.
 - `documents/` - source map, contracts index, email export notes, Drive file map,
   templates, forms.
