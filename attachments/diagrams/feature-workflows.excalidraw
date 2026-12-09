@@ -1,0 +1,1864 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "seating_workflow",
+      "type": "rectangle",
+      "x": 55,
+      "y": 45,
+      "width": 680,
+      "height": 1210,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_workflow_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 748428115,
+      "version": 1,
+      "versionNonce": 231272337,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_workflow_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_workflow_text",
+      "type": "text",
+      "x": 60,
+      "y": 50,
+      "width": 670,
+      "height": 25.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_workflow_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 859100724,
+      "version": 1,
+      "versionNonce": 1539065376,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "SEATING CHART AND PLACE CARDS",
+      "originalText": "SEATING CHART AND PLACE CARDS",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "seating_workflow",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_workflow",
+      "type": "rectangle",
+      "x": 785,
+      "y": 45,
+      "width": 680,
+      "height": 1210,
+      "angle": 0,
+      "strokeColor": "#6741d9",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_workflow_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 381764880,
+      "version": 1,
+      "versionNonce": 444389878,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_workflow_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_workflow_text",
+      "type": "text",
+      "x": 790,
+      "y": 50,
+      "width": 670,
+      "height": 25.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_workflow_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 993261389,
+      "version": 1,
+      "versionNonce": 991446800,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "TRIVIA NIGHT DECK",
+      "originalText": "TRIVIA NIGHT DECK",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "trivia_workflow",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "google_workspace",
+      "type": "rectangle",
+      "x": 810,
+      "y": 970,
+      "width": 630,
+      "height": 250,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "google_workspace_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1326526078,
+      "version": 1,
+      "versionNonce": 956193042,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "google_workspace_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "google_workspace_text",
+      "type": "text",
+      "x": 815,
+      "y": 975,
+      "width": 620,
+      "height": 25.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "google_workspace_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1895679204,
+      "version": 1,
+      "versionNonce": 344122960,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "GOOGLE WORKSPACE",
+      "originalText": "GOOGLE WORKSPACE",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "google_workspace",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_guest_inputs",
+      "type": "rectangle",
+      "x": 105,
+      "y": 150,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_guest_inputs_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1590149649,
+      "version": 1,
+      "versionNonce": 707090875,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_guest_inputs_text"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_1"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_guest_inputs_text",
+      "type": "text",
+      "x": 110,
+      "y": 197.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_guest_inputs_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 501137431,
+      "version": 1,
+      "versionNonce": 1417927659,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The guest export and allergy notes stay in the local vault when private mode is on.\nThey include attendance, meal choices, and table constraints.",
+      "originalText": "The guest export and allergy notes stay in the local vault when private mode is on.\nThey include attendance, meal choices, and table constraints.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_guest_inputs",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_reconcile",
+      "type": "rectangle",
+      "x": 105,
+      "y": 360,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "#ebfbee",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_reconcile_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1905133881,
+      "version": 1,
+      "versionNonce": 8500874,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_reconcile_text"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_1"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_2"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_reconcile_text",
+      "type": "text",
+      "x": 110,
+      "y": 417.5,
+      "width": 570,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_reconcile_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 839086267,
+      "version": 1,
+      "versionNonce": 914592267,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent matches people and households, keeps attendees, and flags missing or conflicting details.",
+      "originalText": "The agent matches people and households, keeps attendees, and flags missing or conflicting details.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_reconcile",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_review_assignments",
+      "type": "rectangle",
+      "x": 105,
+      "y": 570,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#e8590c",
+      "backgroundColor": "#fff4e6",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_review_assignments_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2106325070,
+      "version": 1,
+      "versionNonce": 1167790636,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_review_assignments_text"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_2"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_3"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_review_assignments_text",
+      "type": "text",
+      "x": 110,
+      "y": 617.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_review_assignments_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 960499856,
+      "version": 1,
+      "versionNonce": 1633652029,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent shows proposed table assignments.\nThe user approves them before print files are built.",
+      "originalText": "The agent shows proposed table assignments.\nThe user approves them before print files are built.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_review_assignments",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_build_print_files",
+      "type": "rectangle",
+      "x": 105,
+      "y": 780,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "#ebfbee",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_build_print_files_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 698836524,
+      "version": 1,
+      "versionNonce": 1039753934,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_build_print_files_text"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_3"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_4"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_build_print_files_text",
+      "type": "text",
+      "x": 110,
+      "y": 827.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_build_print_files_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 894301333,
+      "version": 1,
+      "versionNonce": 2144397455,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent creates and renders two PDFs.\nIt checks guest counts, clipping, overlaps, and card alignment.",
+      "originalText": "The agent creates and renders two PDFs.\nIt checks guest counts, clipping, overlaps, and card alignment.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_build_print_files",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_print_outputs",
+      "type": "rectangle",
+      "x": 105,
+      "y": 1010,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#6741d9",
+      "backgroundColor": "#f3f0ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_print_outputs_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1707968186,
+      "version": 1,
+      "versionNonce": 1661352879,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_print_outputs_text"
+        },
+        {
+          "type": "arrow",
+          "id": "seating_step_4"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "seating_print_outputs_text",
+      "type": "text",
+      "x": 110,
+      "y": 1057.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "seating_print_outputs_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 2080884808,
+      "version": 1,
+      "versionNonce": 1556143745,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The chart shows tables, meals, and allergy callouts.\nEach place card shows one guest's name and table.",
+      "originalText": "The chart shows tables, meals, and allergy callouts.\nEach place card shows one guest's name and table.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_print_outputs",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_content",
+      "type": "rectangle",
+      "x": 835,
+      "y": 150,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#6741d9",
+      "backgroundColor": "#f3f0ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_content_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1042395906,
+      "version": 1,
+      "versionNonce": 271847315,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_content_text"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_1"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_content_text",
+      "type": "text",
+      "x": 840,
+      "y": 197.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_content_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1290908410,
+      "version": 1,
+      "versionNonce": 2147274204,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The user supplies or approves questions and answers.\nThey choose the event style, palette, and photos.",
+      "originalText": "The user supplies or approves questions and answers.\nThey choose the event style, palette, and photos.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_content",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_approve_questions",
+      "type": "rectangle",
+      "x": 835,
+      "y": 360,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#e8590c",
+      "backgroundColor": "#fff4e6",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_approve_questions_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 795140051,
+      "version": 1,
+      "versionNonce": 1875353670,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_approve_questions_text"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_1"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_2"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_approve_questions_text",
+      "type": "text",
+      "x": 840,
+      "y": 407.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_approve_questions_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 937089821,
+      "version": 1,
+      "versionNonce": 1430952327,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "If the user supplies only topics, the agent drafts questions.\nThe user approves them before the deck is built.",
+      "originalText": "If the user supplies only topics, the agent drafts questions.\nThe user approves them before the deck is built.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_approve_questions",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_build_deck",
+      "type": "rectangle",
+      "x": 835,
+      "y": 570,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#2f9e44",
+      "backgroundColor": "#ebfbee",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_build_deck_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 147408014,
+      "version": 1,
+      "versionNonce": 1142303430,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_build_deck_text"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_2"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_3"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_build_deck_text",
+      "type": "text",
+      "x": 840,
+      "y": 617.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_build_deck_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 256100170,
+      "version": 1,
+      "versionNonce": 1892581225,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent builds editable 16:9 slides with question and reveal pairs.\nImage slots stay replaceable.",
+      "originalText": "The agent builds editable 16:9 slides with question and reveal pairs.\nImage slots stay replaceable.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_build_deck",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_editable_pptx",
+      "type": "rectangle",
+      "x": 835,
+      "y": 780,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_editable_pptx_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2002447520,
+      "version": 1,
+      "versionNonce": 1227873266,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_editable_pptx_text"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_3"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_4"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_editable_pptx_text",
+      "type": "text",
+      "x": 840,
+      "y": 827.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_editable_pptx_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1995408130,
+      "version": 1,
+      "versionNonce": 991157014,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent returns an editable PowerPoint file.\nThe text and image objects remain editable.",
+      "originalText": "The agent returns an editable PowerPoint file.\nThe text and image objects remain editable.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_editable_pptx",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_google_slides",
+      "type": "rectangle",
+      "x": 835,
+      "y": 1010,
+      "width": 580,
+      "height": 135,
+      "angle": 0,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_google_slides_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1575229017,
+      "version": 1,
+      "versionNonce": 61403101,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_google_slides_text"
+        },
+        {
+          "type": "arrow",
+          "id": "trivia_step_4"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "trivia_google_slides_text",
+      "type": "text",
+      "x": 840,
+      "y": 1057.5,
+      "width": 570,
+      "height": 40.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "trivia_google_slides_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1139779245,
+      "version": 1,
+      "versionNonce": 492780554,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The user uploads the file to Drive.\nIn Google Slides, they save it as a native Slides copy.",
+      "originalText": "The user uploads the file to Drive.\nIn Google Slides, they save it as a native Slides copy.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_google_slides",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_step_1",
+      "type": "arrow",
+      "x": 395.0,
+      "y": 285,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 807059881,
+      "version": 1,
+      "versionNonce": 1091949833,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_step_1_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "seating_guest_inputs",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "seating_reconcile",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "seating_step_1_text",
+      "type": "text",
+      "x": 323.1,
+      "y": 312.5,
+      "width": 143.81,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 926030220,
+      "version": 1,
+      "versionNonce": 510843711,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Guest data arrives.",
+      "originalText": "Guest data arrives.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_step_1",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_step_2",
+      "type": "arrow",
+      "x": 395.0,
+      "y": 495,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 549263826,
+      "version": 1,
+      "versionNonce": 1848666882,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_step_2_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "seating_reconcile",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "seating_review_assignments",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "seating_step_2_text",
+      "type": "text",
+      "x": 323.77,
+      "y": 522.5,
+      "width": 142.46,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1702461916,
+      "version": 1,
+      "versionNonce": 1668822556,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent checks.",
+      "originalText": "The agent checks.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_step_2",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_step_3",
+      "type": "arrow",
+      "x": 395.0,
+      "y": 705,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1807947669,
+      "version": 1,
+      "versionNonce": 1814124467,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_step_3_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "seating_review_assignments",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "seating_build_print_files",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "seating_step_3_text",
+      "type": "text",
+      "x": 321.25,
+      "y": 732.5,
+      "width": 147.5,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1274215247,
+      "version": 1,
+      "versionNonce": 237213749,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The user approves.",
+      "originalText": "The user approves.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_step_3",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "seating_step_4",
+      "type": "arrow",
+      "x": 395.0,
+      "y": 915,
+      "width": 0.0,
+      "height": 95,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 907811951,
+      "version": 1,
+      "versionNonce": 1048841424,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "seating_step_4_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          95
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "seating_build_print_files",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "seating_print_outputs",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "seating_step_4_text",
+      "type": "text",
+      "x": 323.77,
+      "y": 952.5,
+      "width": 142.46,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 15678001,
+      "version": 1,
+      "versionNonce": 883120970,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The agent checks.",
+      "originalText": "The agent checks.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "seating_step_4",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_step_1",
+      "type": "arrow",
+      "x": 1125.0,
+      "y": 285,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2004540937,
+      "version": 1,
+      "versionNonce": 357349129,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_step_1_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "trivia_content",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "trivia_approve_questions",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "trivia_step_1_text",
+      "type": "text",
+      "x": 1060.32,
+      "y": 312.5,
+      "width": 129.36,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1385730138,
+      "version": 1,
+      "versionNonce": 388146892,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Questions arrive.",
+      "originalText": "Questions arrive.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_step_1",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_step_2",
+      "type": "arrow",
+      "x": 1125.0,
+      "y": 495,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1840674061,
+      "version": 1,
+      "versionNonce": 1860017911,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_step_2_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "trivia_approve_questions",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "trivia_build_deck",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "trivia_step_2_text",
+      "type": "text",
+      "x": 1051.25,
+      "y": 522.5,
+      "width": 147.5,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 427419148,
+      "version": 1,
+      "versionNonce": 696605172,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The user approves.",
+      "originalText": "The user approves.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_step_2",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_step_3",
+      "type": "arrow",
+      "x": 1125.0,
+      "y": 705,
+      "width": 0.0,
+      "height": 75,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1931971414,
+      "version": 1,
+      "versionNonce": 1635242791,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_step_3_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.0,
+          75
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "trivia_build_deck",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "trivia_editable_pptx",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "trivia_step_3_text",
+      "type": "text",
+      "x": 1064.69,
+      "y": 732.5,
+      "width": 120.62,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1361867882,
+      "version": 1,
+      "versionNonce": 1360956844,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Slides are built.",
+      "originalText": "Slides are built.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_step_3",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "trivia_step_4",
+      "type": "arrow",
+      "x": 1125.0,
+      "y": 915,
+      "width": 175.0,
+      "height": 95,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": {
+        "type": 2
+      },
+      "seed": 1397570035,
+      "version": 1,
+      "versionNonce": 1939758257,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "trivia_step_4_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          175.0,
+          95
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": false,
+      "startBinding": {
+        "elementId": "trivia_editable_pptx",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "trivia_google_slides",
+        "focus": 0,
+        "gap": 6
+      }
+    },
+    {
+      "id": "trivia_step_4_text",
+      "type": "text",
+      "x": 1145.3,
+      "y": 952.5,
+      "width": 134.4,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1174391607,
+      "version": 1,
+      "versionNonce": 507185347,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "The user imports.",
+      "originalText": "The user imports.",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "trivia_step_4",
+      "lineHeight": 1.25,
+      "autoResize": true
+    },
+    {
+      "id": "watermark",
+      "type": "rectangle",
+      "x": 1270,
+      "y": 1300,
+      "width": 190,
+      "height": 48,
+      "angle": 0,
+      "strokeColor": "#868e96",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "watermark_group"
+      ],
+      "frameId": null,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1227414857,
+      "version": 1,
+      "versionNonce": 1731905914,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "watermark_text"
+        }
+      ],
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "watermark_text",
+      "type": "text",
+      "x": 1275,
+      "y": 1314.0,
+      "width": 180,
+      "height": 20.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "watermark_group"
+      ],
+      "frameId": null,
+      "roundness": null,
+      "seed": 1265337461,
+      "version": 1,
+      "versionNonce": 564374133,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Eve Kazarian",
+      "originalText": "Eve Kazarian",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": "watermark",
+      "lineHeight": 1.25,
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

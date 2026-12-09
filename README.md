@@ -41,6 +41,8 @@ sessions, and walkthroughs.
 
 [![Agent operating loop](attachments/diagrams/agent-loop.svg)](attachments/diagrams/agent-loop.excalidraw)
 
+[![Seating chart, place card, and trivia deck workflows](attachments/diagrams/feature-workflows.svg)](attachments/diagrams/feature-workflows.excalidraw)
+
 ## Quick Start
 
 See [QUICKSTART.md](QUICKSTART.md) for first-run prompts and feature overview.
