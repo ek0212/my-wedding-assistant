@@ -163,7 +163,8 @@ wiki facts.
 
 ### Seating Chart And Place Cards
 
-Drop your guest export, such as a Zola CSV, into `raw/unprocessed/`. Add any
+Drop your guest list, such as a Zola or The Knot export or your own
+spreadsheet, into `raw/unprocessed/`. Add any
 allergy or meal notes guests sent you.
 
 Ask:
@@ -173,12 +174,14 @@ Use .agents/skills/seating-chart-and-place-cards/SKILL.md.
 First, ask me anything you need for an accurate layout, such as room size,
 table shape and size, where the dance floor and bar go, and who needs special
 seating.
-Reconcile my guest export in raw/unprocessed/ with the meal choices and
-allergies I give you. Keep only guests who are attending.
-We have [10] tables of [10]. Keep couples and families together.
-Show me the table assignments first. Then make a seating chart PDF I can print
-as a 24 x 36 poster at FedEx, with each guest's meal and any allergy, and place
-cards for Avery [5302] tent cards with each guest's name and table number.
+Match my guest list in raw/unprocessed/ with the meals and allergies I give
+you. Keep only guests who are attending.
+Ask me how many tables we have and how many seats each holds. Keep couples and
+families together. Show me the table assignments first.
+Then ask me whether I'm printing at home or at a print shop, what size I want
+the seating chart, and which card stock I want for place cards. Make the seating
+chart PDF with each guest's meal and any allergy, and place cards with each
+guest's name and table number, sized to what I choose.
 ```
 
 The agent should flag unmatched names and missing meals before building, then

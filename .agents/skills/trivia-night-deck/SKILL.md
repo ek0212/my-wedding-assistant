@@ -37,6 +37,20 @@ The user writes or approves the questions. The agent builds the deck.
 3. Choose File, then Save as Google Slides.
 4. Click each placeholder image and choose Replace image.
 
+## Lessons From Completed Artifacts
+
+- When the user supplies a prior deck, inspect it for its visual system before
+  building: background, heading and body fonts, palette, image treatments, and
+  question/reveal rhythm. One wedding example used a pale ice-blue background
+  (`#F5FAFE`), Georgia headings, Arial body text, navy text, blue accents, and
+  split-image or triptych layouts. These are reference traits, not defaults.
+- Keep text editable and each image placeholder independently replaceable.
+  For a short sample, fit at least one complete question-and-reveal pair within
+  the requested slide cap rather than sacrificing the answer reveal.
+- A `.pptx` intended for Google Slides is not a native Slides file until the
+  user imports and saves the converted copy. Describe the format accurately
+  and verify the converted result before claiming it is ready in Slides.
+
 ## Output
 
 Return the deck path, slide count, and any questions still missing answers or

@@ -7,7 +7,8 @@ Build print files. User reviews before printing.
 
 ## Inputs
 
-- Guest export, such as a Zola, The Knot, or Joy CSV or Excel file.
+- Guest list, such as a Zola, The Knot, or Joy export, or the user's own
+  spreadsheet.
 - Meal choices and food preferences.
 - Allergies and dietary restrictions, including any sent by text or email.
 - Table count, seats per table, and table names or numbers.
@@ -54,7 +55,7 @@ placeholders on the output.
    - One labeled circle or rectangle per table.
    - Guest name, meal, and allergy for each seat.
    - Allergies in a clear contrasting color with a legend.
-   - Poster size for a print shop, such as 24 x 36 in, or letter size for home.
+   - Use the poster or page size the user chose. Ask if it is missing.
 6. Build place cards as a PDF matched to the chosen card stock.
    - Use the Avery template dimensions for the exact product number.
    - Include guest name and table. Add a meal icon or allergy note if requested.
@@ -69,6 +70,24 @@ placeholders on the output.
   card stock before printing the full set.
 - Print shops usually need a PDF with the final trim size stated.
 - Set home printers to actual size, not fit to page.
+
+## Lessons From Completed Artifacts
+
+- Treat room renderings as planning illustrations, not venue-approved floor
+  plans. Use measured dimensions and fixed features. Have the venue confirm
+  table clearances, service aisles, partitions, and emergency egress.
+- Separate guest counts from seated vendors or other non-guests. Reconcile
+  attendance, occupied seats, open seats, table capacities, and meal totals
+  against the approved source before export.
+- Keep operational and guest-facing outputs separate. The catering copy may
+  show confirmed meals, allergies, or dietary notes at each seat. Do not expose
+  those details on public charts or place cards unless requested. A blank
+  source field means unknown, not "none" or a default meal.
+- Generate the chart and all place cards from the same approved seating data.
+  Report their counts and flag companion files that still use an older source.
+- For stock-specific cards, verify the exact template dimensions and page
+  alignment. A PDF that looks centered can still drift on the physical sheet;
+  test one plain-paper print at actual size before printing the full set.
 
 ## Safety
 
